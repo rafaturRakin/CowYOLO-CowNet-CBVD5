@@ -1,0 +1,12 @@
+{
+    "python": "3.13.16",
+    "ultralytics": "8.3.217",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "gpu": "Tesla T4",
+    "gpu_memory_GB": 14.56317138671875,
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "cpu_logical_cores": 2,
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "dataset_hash": "096cfc76225397bb24dddf118ac1e5838ac3542660a7d033005232d4c016a140"
+}
