@@ -1,0 +1,16 @@
+{
+    "device": "cpu",
+    "precision": "FP32",
+    "batch_size": 1,
+    "image_size": 640,
+    "warmup_iterations": 20,
+    "measured_iterations": 100,
+    "mean_ms": 451.6817475800144,
+    "std_ms": 214.4807443928914,
+    "median_ms": 365.28821099955167,
+    "p95_ms": 982.0031737003316,
+    "min_ms": 334.2966219997834,
+    "max_ms": 1242.9862970002432,
+    "FPS": 2.2139482176504206,
+    "cpu_threads": 2
+}

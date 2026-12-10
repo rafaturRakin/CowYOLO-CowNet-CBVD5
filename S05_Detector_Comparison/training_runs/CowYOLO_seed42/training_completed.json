@@ -1,0 +1,12 @@
+{
+    "model": "CowYOLO",
+    "seed": 42,
+    "epochs_completed": 20,
+    "training_wall_seconds": 1329.7895315779997,
+    "training_wall_minutes": 22.163158859633327,
+    "wall_seconds_per_epoch": 66.48947657889998,
+    "experiment_hash": "48f84e353dabf328a84d5f1e86bb501f2a9c4ef821610aea0a53cb3ff9df7252",
+    "dataset_hash": "096cfc76225397bb24dddf118ac1e5838ac3542660a7d033005232d4c016a140",
+    "epoch_seconds_mean": 65.351,
+    "epoch_seconds_std": 2.1229661186775126
+}

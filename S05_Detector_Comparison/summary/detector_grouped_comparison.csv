@@ -1,0 +1,23 @@
+,YOLOv8n,CowYOLO,YOLOv8s
+Parameters (M),3.011,6.724,11.136
+GFLOPs,8.192,24.952,28.642
+Checkpoint Size (MB),6.221,13.658,22.490
+Training Time (min),20.840,22.163,22.653
+Wall Time per Epoch (s),62.520,66.489,67.958
+Mean Epoch Time (s),60.768,65.351,66.788
+Precision (%),77.245,82.448,80.189
+Recall (%),77.589,81.041,80.799
+F1-score (%),77.417,81.739,80.493
+mAP50 (%),81.729,85.238,84.697
+mAP50-95 (%),40.356,45.059,44.436
+Standard AP Precision (%),79.074,82.448,81.071
+Standard AP Recall (%),76.086,81.041,80.039
+Standard AP F1-score (%),77.551,81.739,80.552
+Standard mAP50 (%),82.816,86.264,86.014
+Standard mAP50-95 (%),36.766,41.507,40.881
+GPU Latency (ms),5.705,8.278,9.700
+GPU P95 Latency (ms),6.723,8.422,9.837
+GPU FPS,175.288,120.799,103.089
+CPU Latency (ms),163.512,400.670,451.682
+CPU P95 Latency (ms),364.283,797.411,982.003
+CPU FPS,6.116,2.496,2.214

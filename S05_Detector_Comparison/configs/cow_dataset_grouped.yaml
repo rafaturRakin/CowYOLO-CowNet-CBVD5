@@ -1,0 +1,7 @@
+path: /content/cbvd_detector_cache
+train: images/train
+val: images/val
+test: images/test
+nc: 1
+names:
+  0: cow

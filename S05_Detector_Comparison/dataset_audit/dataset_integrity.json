@@ -1,0 +1,10 @@
+{
+    "total_images": 3199,
+    "total_videos": 537,
+    "total_bounding_boxes": 25324,
+    "video_leakage": false,
+    "annotation_errors": 0,
+    "content_audit_performed": true,
+    "manifest_hash": "1b846dc4197e2a71eb3e716412ff80dae4dae2526187d83a6d72b1e3dc5dd064",
+    "dataset_hash": "096cfc76225397bb24dddf118ac1e5838ac3542660a7d033005232d4c016a140"
+}

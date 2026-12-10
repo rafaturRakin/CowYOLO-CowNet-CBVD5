@@ -1,0 +1,12 @@
+parameter,original,controlled
+cfg,,__REMOVED__
+data,cow_yolo_dataset.yaml,__REMOVED__
+device,0,0
+exist_ok,True,False
+mode,train,__REMOVED__
+model,cow_yolo.yaml,__REMOVED__
+name,exp,__REMOVED__
+pretrained,True,False
+project,cowyolo_training,__REMOVED__
+seed,42,__REMOVED__
+task,detect,__REMOVED__

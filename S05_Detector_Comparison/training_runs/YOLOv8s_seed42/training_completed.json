@@ -1,0 +1,12 @@
+{
+    "model": "YOLOv8s",
+    "seed": 42,
+    "epochs_completed": 20,
+    "training_wall_seconds": 1359.1613793179995,
+    "training_wall_minutes": 22.65268965529999,
+    "wall_seconds_per_epoch": 67.95806896589997,
+    "experiment_hash": "48f84e353dabf328a84d5f1e86bb501f2a9c4ef821610aea0a53cb3ff9df7252",
+    "dataset_hash": "096cfc76225397bb24dddf118ac1e5838ac3542660a7d033005232d4c016a140",
+    "epoch_seconds_mean": 66.7885,
+    "epoch_seconds_std": 3.2102401494034827
+}

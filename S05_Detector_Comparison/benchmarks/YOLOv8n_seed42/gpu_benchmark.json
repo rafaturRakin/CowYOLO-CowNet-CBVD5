@@ -1,0 +1,16 @@
+{
+    "device": "cuda:0",
+    "precision": "FP32",
+    "batch_size": 1,
+    "image_size": 640,
+    "warmup_iterations": 50,
+    "measured_iterations": 200,
+    "mean_ms": 5.704911555012586,
+    "std_ms": 0.732543731137159,
+    "median_ms": 5.529884499992477,
+    "p95_ms": 6.723192999947967,
+    "min_ms": 5.25701200012918,
+    "max_ms": 11.022800999853644,
+    "FPS": 175.28755535593817,
+    "cpu_threads": null
+}

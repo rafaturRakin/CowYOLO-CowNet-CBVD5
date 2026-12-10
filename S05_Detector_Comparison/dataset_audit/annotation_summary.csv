@@ -1,0 +1,4 @@
+split,images,bounding_boxes,empty_labels
+train,2238,17231,0
+val,319,2896,0
+test,642,5197,0
