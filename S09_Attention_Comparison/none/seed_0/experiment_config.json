@@ -1,0 +1,18 @@
+{
+    "attention": "none",
+    "seed": 0,
+    "epochs": 15,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "train_folds": [
+        2,
+        3,
+        4
+    ],
+    "val_fold": 1,
+    "test_fold": 0,
+    "torch_version": "2.14.1+cu130",
+    "cpu_threads": 1,
+    "gpu": "Tesla T4"
+}
