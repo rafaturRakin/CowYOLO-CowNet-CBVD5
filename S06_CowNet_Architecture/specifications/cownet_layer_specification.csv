@@ -1,0 +1,20 @@
+block,operation,input (C×H×W),output (C×H×W),parameters,MACs,MACs (M)
+Stem,"Conv 3×3, stride 2, pad 1, no bias; BN; ReLU",3×224×224,32×112×112,928,"10,838,016",10.84
+Stage 1,"DSC 32→64, stride 2: depthwise 3×3 (pad 1), pointwise 1×1, BN, ReLU",32×112×112,64×56×56,"2,464","7,325,696",7.33
+Stage 1,"DSC 64→64, stride 1: depthwise 3×3 (pad 1), pointwise 1×1, BN, ReLU",64×56×56,64×56×56,"4,800","14,651,392",14.65
+Stage 1,"BCSA(64): SE (reduction 4) ∥ spatial (mean/max, 7×7 conv, pad 3, no bias); product + input; 1×1 conv; BN",64×56×56,64×56×56,"6,370","13,154,432",13.15
+Stage 2,"DSC 64→128, stride 2: depthwise 3×3 (pad 1), pointwise 1×1, BN, ReLU",64×56×56,128×28×28,"9,024","6,874,112",6.87
+Stage 2,"DSC 128→128, stride 1: depthwise 3×3 (pad 1), pointwise 1×1, BN, ReLU",128×28×28,128×28×28,"17,792","13,748,224",13.75
+Stage 2,"BCSA(128): SE (reduction 4) ∥ spatial (mean/max, 7×7 conv, pad 3, no bias); product + input; 1×1 conv; BN",128×28×28,128×28×28,"24,930","12,930,080",12.93
+Stage 3,"DSC 128→256, stride 2: depthwise 3×3 (pad 1), pointwise 1×1, BN, ReLU",128×28×28,256×14×14,"34,432","6,648,320",6.65
+Stage 3,"DSC 256→256, stride 1: depthwise 3×3 (pad 1), pointwise 1×1, BN, ReLU",256×14×14,256×14×14,"68,352","13,296,640",13.30
+Stage 3,"DSC 256→256, stride 1: depthwise 3×3 (pad 1), pointwise 1×1, BN, ReLU",256×14×14,256×14×14,"68,352","13,296,640",13.30
+Stage 3,"BCSA(256): SE (reduction 4) ∥ spatial (mean/max, 7×7 conv, pad 3, no bias); product + input; 1×1 conv; BN",256×14×14,256×14×14,"98,914","12,897,032",12.90
+Stage 4,"DSC 256→512, stride 2: depthwise 3×3 (pad 1), pointwise 1×1, BN, ReLU",256×14×14,512×7×7,"134,400","6,535,424",6.54
+Stage 4,"DSC 512→512, stride 1: depthwise 3×3 (pad 1), pointwise 1×1, BN, ReLU",512×7×7,512×7×7,"267,776","13,070,848",13.07
+Stage 4,"BCSA(512): SE (reduction 4) ∥ spatial (mean/max, 7×7 conv, pad 3, no bias); product + input; 1×1 conv; BN",512×7×7,512×7×7,"394,338","12,980,930",12.98
+Head,Global average pooling,512×7×7,512,0,0,0.00
+Head,Dropout 0.2; Linear 512→256 (bias); ReLU,512,256,"131,328","131,072",0.13
+Head,Dropout 0.1; Linear 256→128 (bias); ReLU,256,128,"32,896","32,768",0.03
+Head,Linear 128→3 (bias); logits,128,3,387,384,0.00
+Total,,,,"1,297,483","158,412,010",158.41
