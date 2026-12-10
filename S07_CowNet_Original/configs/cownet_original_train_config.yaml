@@ -1,0 +1,123 @@
+model:
+  name: CowNet
+  version: "1.0"
+  parameters: 1297483
+  initialization: PyTorch default random initialization
+  pretrained_weights: false
+  input_channels: 3
+  input_size: [224, 224]
+  dropout: 0.2
+  classes:
+    - feeding
+    - lying_down
+    - standing
+
+data:
+  source: CBVD-5 cropped images
+  loading_method: torchvision.datasets.ImageFolder
+
+  classes:
+    feeding: 0
+    lying_down: 1
+    standing: 2
+
+  split:
+    train: 2930
+    validation: 416
+    test: 840
+    ratio: "70:10:20"
+    random_state: 42
+    verification: external_dataset_preparation
+
+  train_transforms:
+    - Resize: [224, 224]
+    - RandomHorizontalFlip:
+        p: 0.5
+    - RandomRotation:
+        degrees: 10
+        interpolation: NEAREST
+        fill: 0
+    - ColorJitter:
+        brightness: 0.2
+        contrast: 0.2
+        saturation: 0.0
+        hue: 0.0
+    - ToTensor
+    - Normalize:
+        mean: [0.485, 0.456, 0.406]
+        std: [0.229, 0.224, 0.225]
+
+  evaluation_transforms:
+    - Resize: [224, 224]
+    - ToTensor
+    - Normalize:
+        mean: [0.485, 0.456, 0.406]
+        std: [0.229, 0.224, 0.225]
+
+  sampling:
+    train_shuffle: true
+    validation_shuffle: false
+    test_shuffle: false
+    class_weights: false
+    oversampling: false
+
+  dataloader:
+    batch_size: 32
+    num_workers: 2
+    pin_memory: false
+    drop_last: false
+
+training:
+  loss:
+    name: CrossEntropyLoss
+    weight: null
+    label_smoothing: 0.0
+
+  optimizer:
+    name: AdamW
+    learning_rate: 0.001
+    weight_decay: 0.0001
+    betas: [0.9, 0.999]
+    eps: 1.0e-8
+
+  scheduler:
+    name: CosineAnnealingLR
+    T_max: 15
+    eta_min: 0.0
+    step: once_per_epoch
+
+  epochs_requested: 15
+  epochs_completed: 15
+
+  early_stopping: false
+  gradient_clipping: false
+  warmup: false
+  mixed_precision: false
+
+  checkpoint:
+    filename: cownetv1_best.pth
+    selection_metric: validation_accuracy
+    selection_mode: max
+    best_validation_accuracy: 98.80
+    first_best_epoch: 12
+    checkpoint_update_condition: strictly_greater
+
+  random_seed:
+    explicitly_fixed: false
+    value: null
+
+environment:
+  platform: Google Colab
+  gpu: NVIDIA Tesla T4
+  python: "3.12.12"  
+  pytorch: "2.8.0+cu126"   
+  torchvision: "0.23.0"
+
+results:
+  model_parameters: 1297483
+  model_size_mb: 4.95
+  training_time_seconds: 3788.59
+  training_time_minutes: 63.14
+  best_validation_accuracy_percent: 98.80
+  test_samples: 840
+  test_accuracy_percent: 98.0
