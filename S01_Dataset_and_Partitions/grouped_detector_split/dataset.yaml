@@ -1,5 +1,0 @@
-path: /content/drive/MyDrive/Colab Notebooks/CBVD/Revision Files/Helper
-train: yolo_video_split/train.txt
-val: yolo_video_split/val.txt
-test: yolo_video_split/test.txt
-names: {0: cow}
