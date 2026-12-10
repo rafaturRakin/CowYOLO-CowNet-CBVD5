@@ -1,0 +1,2001 @@
+model,device,run,latency_ms
+CowNet,cpu,1,18.903272
+CowNet,cpu,2,18.947952
+CowNet,cpu,3,14.894676
+CowNet,cpu,4,12.436289
+CowNet,cpu,5,12.497528
+CowNet,cpu,6,13.163861
+CowNet,cpu,7,12.175477
+CowNet,cpu,8,12.195596
+CowNet,cpu,9,12.678637
+CowNet,cpu,10,12.581908
+CowNet,cpu,11,12.553768
+CowNet,cpu,12,13.115809
+CowNet,cpu,13,11.708659
+CowNet,cpu,14,11.734169
+CowNet,cpu,15,12.656758
+CowNet,cpu,16,12.270005
+CowNet,cpu,17,11.917236
+CowNet,cpu,18,12.489088
+CowNet,cpu,19,12.393147
+CowNet,cpu,20,12.243678
+CowNet,cpu,21,12.225605
+CowNet,cpu,22,13.560939
+CowNet,cpu,23,13.098968
+CowNet,cpu,24,12.340908
+CowNet,cpu,25,12.67494
+CowNet,cpu,26,11.848031
+CowNet,cpu,27,12.515683
+CowNet,cpu,28,12.05826
+CowNet,cpu,29,12.537438
+CowNet,cpu,30,12.307007
+CowNet,cpu,31,12.539852
+CowNet,cpu,32,12.451317
+CowNet,cpu,33,13.152573
+CowNet,cpu,34,12.819459
+CowNet,cpu,35,13.537577
+CowNet,cpu,36,12.748597
+CowNet,cpu,37,13.229586
+CowNet,cpu,38,16.934133
+CowNet,cpu,39,17.312922
+CowNet,cpu,40,12.577112
+CowNet,cpu,41,12.377393
+CowNet,cpu,42,12.71069
+CowNet,cpu,43,12.173108
+CowNet,cpu,44,12.393434
+CowNet,cpu,45,11.983693
+CowNet,cpu,46,12.196924
+CowNet,cpu,47,12.498624
+CowNet,cpu,48,12.347678
+CowNet,cpu,49,11.891115
+CowNet,cpu,50,11.983097
+CowNet,cpu,51,12.017536
+CowNet,cpu,52,12.797654
+CowNet,cpu,53,11.677953
+CowNet,cpu,54,11.799651
+CowNet,cpu,55,13.614439
+CowNet,cpu,56,13.061597
+CowNet,cpu,57,12.537083
+CowNet,cpu,58,12.940531
+CowNet,cpu,59,11.803484
+CowNet,cpu,60,12.319035
+CowNet,cpu,61,11.654055
+CowNet,cpu,62,14.021653
+CowNet,cpu,63,12.483154
+CowNet,cpu,64,11.900115
+CowNet,cpu,65,12.037254
+CowNet,cpu,66,12.511118
+CowNet,cpu,67,12.809731
+CowNet,cpu,68,12.331362
+CowNet,cpu,69,11.818064
+CowNet,cpu,70,12.097808
+CowNet,cpu,71,13.992948
+CowNet,cpu,72,12.188344
+CowNet,cpu,73,12.236086
+CowNet,cpu,74,12.084826
+CowNet,cpu,75,11.897731
+CowNet,cpu,76,12.282748
+CowNet,cpu,77,12.045936
+CowNet,cpu,78,12.122354
+CowNet,cpu,79,12.018313
+CowNet,cpu,80,11.665422
+CowNet,cpu,81,12.082067
+CowNet,cpu,82,11.745571
+CowNet,cpu,83,17.218808
+CowNet,cpu,84,18.472993
+CowNet,cpu,85,17.845035
+CowNet,cpu,86,12.968709
+CowNet,cpu,87,12.852523
+CowNet,cpu,88,12.611755
+CowNet,cpu,89,12.716062
+CowNet,cpu,90,12.504345
+CowNet,cpu,91,12.677428
+CowNet,cpu,92,12.024315
+CowNet,cpu,93,12.442215
+CowNet,cpu,94,12.611926
+CowNet,cpu,95,11.544725
+CowNet,cpu,96,12.044129
+CowNet,cpu,97,11.846713
+CowNet,cpu,98,12.80704
+CowNet,cpu,99,12.410629
+CowNet,cpu,100,12.158087
+CowNet,cpu,101,12.784799
+CowNet,cpu,102,12.628569
+CowNet,cpu,103,11.711072
+CowNet,cpu,104,12.203924
+CowNet,cpu,105,11.561205
+CowNet,cpu,106,12.684887
+CowNet,cpu,107,13.113547
+CowNet,cpu,108,12.372687
+CowNet,cpu,109,11.69829
+CowNet,cpu,110,12.0366
+CowNet,cpu,111,12.081173
+CowNet,cpu,112,12.913288
+CowNet,cpu,113,12.140123
+CowNet,cpu,114,12.477561
+CowNet,cpu,115,11.947969
+CowNet,cpu,116,12.851412
+CowNet,cpu,117,14.255974
+CowNet,cpu,118,16.115632
+CowNet,cpu,119,12.173034
+CowNet,cpu,120,12.145829
+CowNet,cpu,121,11.78642
+CowNet,cpu,122,12.058108
+CowNet,cpu,123,12.334933
+CowNet,cpu,124,11.671759
+CowNet,cpu,125,12.132825
+CowNet,cpu,126,12.321246
+CowNet,cpu,127,12.370874
+CowNet,cpu,128,12.3136
+CowNet,cpu,129,11.451944
+CowNet,cpu,130,11.77854
+CowNet,cpu,131,11.594968
+CowNet,cpu,132,12.274474
+CowNet,cpu,133,11.964372
+CowNet,cpu,134,11.692529
+CowNet,cpu,135,13.249327
+CowNet,cpu,136,12.178508
+CowNet,cpu,137,12.205776
+CowNet,cpu,138,12.507983
+CowNet,cpu,139,12.525056
+CowNet,cpu,140,12.484918
+CowNet,cpu,141,12.002187
+CowNet,cpu,142,12.506819
+CowNet,cpu,143,12.850462
+CowNet,cpu,144,12.128668
+CowNet,cpu,145,11.887662
+CowNet,cpu,146,12.614871
+CowNet,cpu,147,12.052215
+CowNet,cpu,148,12.158282
+CowNet,cpu,149,11.549615
+CowNet,cpu,150,12.261728
+CowNet,cpu,151,14.39132
+CowNet,cpu,152,12.573304
+CowNet,cpu,153,11.97452
+CowNet,cpu,154,12.399292
+CowNet,cpu,155,12.352065
+CowNet,cpu,156,12.292239
+CowNet,cpu,157,12.166336
+CowNet,cpu,158,12.744906
+CowNet,cpu,159,12.076977
+CowNet,cpu,160,11.976835
+CowNet,cpu,161,12.019758
+CowNet,cpu,162,11.921365
+CowNet,cpu,163,12.072817
+CowNet,cpu,164,12.155931
+CowNet,cpu,165,12.440664
+CowNet,cpu,166,14.435488
+CowNet,cpu,167,18.945795
+CowNet,cpu,168,19.683398
+CowNet,cpu,169,14.768717
+CowNet,cpu,170,11.816549
+CowNet,cpu,171,12.229339
+CowNet,cpu,172,11.605701
+CowNet,cpu,173,12.065508
+CowNet,cpu,174,12.745998
+CowNet,cpu,175,11.832796
+CowNet,cpu,176,12.031577
+CowNet,cpu,177,11.88199
+CowNet,cpu,178,11.951406
+CowNet,cpu,179,11.983951
+CowNet,cpu,180,12.38013
+CowNet,cpu,181,12.581306
+CowNet,cpu,182,12.524504
+CowNet,cpu,183,11.756088
+CowNet,cpu,184,12.383695
+CowNet,cpu,185,12.097549
+CowNet,cpu,186,12.330161
+CowNet,cpu,187,12.686967
+CowNet,cpu,188,12.417313
+CowNet,cpu,189,11.67386
+CowNet,cpu,190,12.525821
+CowNet,cpu,191,12.141596
+CowNet,cpu,192,12.354967
+CowNet,cpu,193,11.822621
+CowNet,cpu,194,11.922533
+CowNet,cpu,195,12.243869
+CowNet,cpu,196,13.476427
+CowNet,cpu,197,15.654503
+CowNet,cpu,198,14.894215
+CowNet,cpu,199,12.351496
+CowNet,cpu,200,12.04931
+CowNet,cuda:0,1,4.54437
+CowNet,cuda:0,2,5.124543
+CowNet,cuda:0,3,3.81513
+CowNet,cuda:0,4,3.35636
+CowNet,cuda:0,5,3.247677
+CowNet,cuda:0,6,3.584716
+CowNet,cuda:0,7,3.260936
+CowNet,cuda:0,8,3.354477
+CowNet,cuda:0,9,3.460849
+CowNet,cuda:0,10,3.20817
+CowNet,cuda:0,11,3.527936
+CowNet,cuda:0,12,3.49964
+CowNet,cuda:0,13,3.302106
+CowNet,cuda:0,14,3.394993
+CowNet,cuda:0,15,3.574083
+CowNet,cuda:0,16,3.350175
+CowNet,cuda:0,17,3.369095
+CowNet,cuda:0,18,3.613852
+CowNet,cuda:0,19,3.207251
+CowNet,cuda:0,20,3.496422
+CowNet,cuda:0,21,3.58281
+CowNet,cuda:0,22,3.206948
+CowNet,cuda:0,23,3.302566
+CowNet,cuda:0,24,3.794971
+CowNet,cuda:0,25,3.402182
+CowNet,cuda:0,26,3.468641
+CowNet,cuda:0,27,3.516479
+CowNet,cuda:0,28,3.232086
+CowNet,cuda:0,29,3.447356
+CowNet,cuda:0,30,3.562842
+CowNet,cuda:0,31,3.273828
+CowNet,cuda:0,32,3.521967
+CowNet,cuda:0,33,3.31144
+CowNet,cuda:0,34,3.274844
+CowNet,cuda:0,35,3.330508
+CowNet,cuda:0,36,3.434835
+CowNet,cuda:0,37,3.332167
+CowNet,cuda:0,38,3.45821
+CowNet,cuda:0,39,3.229463
+CowNet,cuda:0,40,3.42662
+CowNet,cuda:0,41,3.433541
+CowNet,cuda:0,42,3.48288
+CowNet,cuda:0,43,3.389778
+CowNet,cuda:0,44,3.600755
+CowNet,cuda:0,45,3.24453
+CowNet,cuda:0,46,3.529661
+CowNet,cuda:0,47,3.459713
+CowNet,cuda:0,48,3.360932
+CowNet,cuda:0,49,3.706253
+CowNet,cuda:0,50,3.546092
+CowNet,cuda:0,51,4.778972
+CowNet,cuda:0,52,4.001421
+CowNet,cuda:0,53,4.030813
+CowNet,cuda:0,54,3.650837
+CowNet,cuda:0,55,3.603465
+CowNet,cuda:0,56,3.339872
+CowNet,cuda:0,57,3.206105
+CowNet,cuda:0,58,3.532826
+CowNet,cuda:0,59,3.559464
+CowNet,cuda:0,60,3.378754
+CowNet,cuda:0,61,3.56039
+CowNet,cuda:0,62,3.385197
+CowNet,cuda:0,63,3.285781
+CowNet,cuda:0,64,3.552881
+CowNet,cuda:0,65,3.266151
+CowNet,cuda:0,66,3.568848
+CowNet,cuda:0,67,3.304228
+CowNet,cuda:0,68,3.579867
+CowNet,cuda:0,69,3.355856
+CowNet,cuda:0,70,3.472985
+CowNet,cuda:0,71,3.356229
+CowNet,cuda:0,72,3.717015
+CowNet,cuda:0,73,3.262503
+CowNet,cuda:0,74,3.318372
+CowNet,cuda:0,75,3.461805
+CowNet,cuda:0,76,3.345185
+CowNet,cuda:0,77,3.285649
+CowNet,cuda:0,78,3.503733
+CowNet,cuda:0,79,3.193328
+CowNet,cuda:0,80,3.261029
+CowNet,cuda:0,81,3.524809
+CowNet,cuda:0,82,3.351182
+CowNet,cuda:0,83,3.422436
+CowNet,cuda:0,84,3.436282
+CowNet,cuda:0,85,3.195202
+CowNet,cuda:0,86,3.199965
+CowNet,cuda:0,87,3.41441
+CowNet,cuda:0,88,3.331298
+CowNet,cuda:0,89,3.464585
+CowNet,cuda:0,90,4.064996
+CowNet,cuda:0,91,4.046421
+CowNet,cuda:0,92,3.39477
+CowNet,cuda:0,93,3.56555
+CowNet,cuda:0,94,3.281581
+CowNet,cuda:0,95,4.020774
+CowNet,cuda:0,96,3.356872
+CowNet,cuda:0,97,3.524596
+CowNet,cuda:0,98,3.628
+CowNet,cuda:0,99,3.415551
+CowNet,cuda:0,100,3.585741
+CowNet,cuda:0,101,3.581788
+CowNet,cuda:0,102,3.196894
+CowNet,cuda:0,103,3.212878
+CowNet,cuda:0,104,3.430505
+CowNet,cuda:0,105,3.314022
+CowNet,cuda:0,106,3.402515
+CowNet,cuda:0,107,3.43222
+CowNet,cuda:0,108,3.19836
+CowNet,cuda:0,109,3.86677
+CowNet,cuda:0,110,4.242839
+CowNet,cuda:0,111,4.42324
+CowNet,cuda:0,112,4.948922
+CowNet,cuda:0,113,5.022367
+CowNet,cuda:0,114,4.271315
+CowNet,cuda:0,115,4.579562
+CowNet,cuda:0,116,5.735726
+CowNet,cuda:0,117,5.494797
+CowNet,cuda:0,118,5.63508
+CowNet,cuda:0,119,5.629404
+CowNet,cuda:0,120,6.257882
+CowNet,cuda:0,121,6.03559
+CowNet,cuda:0,122,3.505982
+CowNet,cuda:0,123,3.938801
+CowNet,cuda:0,124,3.446766
+CowNet,cuda:0,125,3.203636
+CowNet,cuda:0,126,3.243889
+CowNet,cuda:0,127,3.674909
+CowNet,cuda:0,128,3.619642
+CowNet,cuda:0,129,3.501462
+CowNet,cuda:0,130,3.468698
+CowNet,cuda:0,131,3.341117
+CowNet,cuda:0,132,3.197641
+CowNet,cuda:0,133,3.486247
+CowNet,cuda:0,134,3.390085
+CowNet,cuda:0,135,3.496757
+CowNet,cuda:0,136,3.323657
+CowNet,cuda:0,137,3.186858
+CowNet,cuda:0,138,3.418512
+CowNet,cuda:0,139,3.365363
+CowNet,cuda:0,140,3.344643
+CowNet,cuda:0,141,3.49372
+CowNet,cuda:0,142,3.333944
+CowNet,cuda:0,143,3.211959
+CowNet,cuda:0,144,3.270451
+CowNet,cuda:0,145,3.30862
+CowNet,cuda:0,146,3.576958
+CowNet,cuda:0,147,3.551118
+CowNet,cuda:0,148,3.359149
+CowNet,cuda:0,149,3.399068
+CowNet,cuda:0,150,3.967523
+CowNet,cuda:0,151,3.232675
+CowNet,cuda:0,152,3.558275
+CowNet,cuda:0,153,3.755263
+CowNet,cuda:0,154,3.392426
+CowNet,cuda:0,155,3.457599
+CowNet,cuda:0,156,3.553457
+CowNet,cuda:0,157,3.215555
+CowNet,cuda:0,158,3.713374
+CowNet,cuda:0,159,3.437683
+CowNet,cuda:0,160,3.641738
+CowNet,cuda:0,161,3.214089
+CowNet,cuda:0,162,3.660831
+CowNet,cuda:0,163,3.471367
+CowNet,cuda:0,164,3.695432
+CowNet,cuda:0,165,3.312765
+CowNet,cuda:0,166,3.21353
+CowNet,cuda:0,167,3.328547
+CowNet,cuda:0,168,3.28994
+CowNet,cuda:0,169,3.539061
+CowNet,cuda:0,170,3.468115
+CowNet,cuda:0,171,3.250005
+CowNet,cuda:0,172,3.241566
+CowNet,cuda:0,173,3.309266
+CowNet,cuda:0,174,3.28159
+CowNet,cuda:0,175,3.423634
+CowNet,cuda:0,176,3.537621
+CowNet,cuda:0,177,3.268456
+CowNet,cuda:0,178,3.187629
+CowNet,cuda:0,179,3.577764
+CowNet,cuda:0,180,3.263244
+CowNet,cuda:0,181,3.397103
+CowNet,cuda:0,182,3.519035
+CowNet,cuda:0,183,3.414958
+CowNet,cuda:0,184,3.333371
+CowNet,cuda:0,185,3.738219
+CowNet,cuda:0,186,3.587733
+CowNet,cuda:0,187,3.656409
+CowNet,cuda:0,188,3.548198
+CowNet,cuda:0,189,3.349548
+CowNet,cuda:0,190,3.579158
+CowNet,cuda:0,191,3.484307
+CowNet,cuda:0,192,3.304869
+CowNet,cuda:0,193,3.82231
+CowNet,cuda:0,194,3.513553
+CowNet,cuda:0,195,3.370791
+CowNet,cuda:0,196,3.301667
+CowNet,cuda:0,197,3.317663
+CowNet,cuda:0,198,3.357361
+CowNet,cuda:0,199,3.597042
+CowNet,cuda:0,200,3.297916
+MobileNetV2,cpu,1,25.018409
+MobileNetV2,cpu,2,24.657922
+MobileNetV2,cpu,3,24.284691
+MobileNetV2,cpu,4,26.23483
+MobileNetV2,cpu,5,36.485596
+MobileNetV2,cpu,6,37.201527
+MobileNetV2,cpu,7,27.351712
+MobileNetV2,cpu,8,26.498741
+MobileNetV2,cpu,9,25.264617
+MobileNetV2,cpu,10,25.031487
+MobileNetV2,cpu,11,26.38358
+MobileNetV2,cpu,12,24.349053
+MobileNetV2,cpu,13,24.434539
+MobileNetV2,cpu,14,30.225226
+MobileNetV2,cpu,15,26.163692
+MobileNetV2,cpu,16,25.003276
+MobileNetV2,cpu,17,23.673597
+MobileNetV2,cpu,18,23.896511
+MobileNetV2,cpu,19,23.616453
+MobileNetV2,cpu,20,23.768905
+MobileNetV2,cpu,21,24.013478
+MobileNetV2,cpu,22,24.877213
+MobileNetV2,cpu,23,23.851476
+MobileNetV2,cpu,24,25.532065
+MobileNetV2,cpu,25,26.204013
+MobileNetV2,cpu,26,24.691999
+MobileNetV2,cpu,27,24.57116
+MobileNetV2,cpu,28,24.215422
+MobileNetV2,cpu,29,24.062719
+MobileNetV2,cpu,30,24.131578
+MobileNetV2,cpu,31,24.670641
+MobileNetV2,cpu,32,27.444033
+MobileNetV2,cpu,33,24.479716
+MobileNetV2,cpu,34,24.260292
+MobileNetV2,cpu,35,24.507798
+MobileNetV2,cpu,36,23.751612
+MobileNetV2,cpu,37,23.400035
+MobileNetV2,cpu,38,24.590325
+MobileNetV2,cpu,39,24.252306
+MobileNetV2,cpu,40,24.68674
+MobileNetV2,cpu,41,24.214114
+MobileNetV2,cpu,42,24.30091
+MobileNetV2,cpu,43,25.350226
+MobileNetV2,cpu,44,24.749574
+MobileNetV2,cpu,45,24.439681
+MobileNetV2,cpu,46,27.154046
+MobileNetV2,cpu,47,35.792912
+MobileNetV2,cpu,48,26.323679
+MobileNetV2,cpu,49,24.24062
+MobileNetV2,cpu,50,24.507805
+MobileNetV2,cpu,51,24.365783
+MobileNetV2,cpu,52,25.04866
+MobileNetV2,cpu,53,27.750143
+MobileNetV2,cpu,54,33.28955
+MobileNetV2,cpu,55,25.501222
+MobileNetV2,cpu,56,24.55545
+MobileNetV2,cpu,57,24.156683
+MobileNetV2,cpu,58,24.29537
+MobileNetV2,cpu,59,23.945088
+MobileNetV2,cpu,60,23.517234
+MobileNetV2,cpu,61,25.169701
+MobileNetV2,cpu,62,23.684153
+MobileNetV2,cpu,63,27.045845
+MobileNetV2,cpu,64,25.593913
+MobileNetV2,cpu,65,23.91206
+MobileNetV2,cpu,66,24.881312
+MobileNetV2,cpu,67,24.59418
+MobileNetV2,cpu,68,24.485211
+MobileNetV2,cpu,69,24.254516
+MobileNetV2,cpu,70,24.172042
+MobileNetV2,cpu,71,24.525103
+MobileNetV2,cpu,72,26.712046
+MobileNetV2,cpu,73,24.275564
+MobileNetV2,cpu,74,24.578276
+MobileNetV2,cpu,75,23.122251
+MobileNetV2,cpu,76,23.563102
+MobileNetV2,cpu,77,24.103534
+MobileNetV2,cpu,78,25.169653
+MobileNetV2,cpu,79,32.18812
+MobileNetV2,cpu,80,44.3997
+MobileNetV2,cpu,81,40.071696
+MobileNetV2,cpu,82,38.618282
+MobileNetV2,cpu,83,37.497477
+MobileNetV2,cpu,84,38.060168
+MobileNetV2,cpu,85,55.623697
+MobileNetV2,cpu,86,36.134607
+MobileNetV2,cpu,87,34.097211
+MobileNetV2,cpu,88,33.56737
+MobileNetV2,cpu,89,37.094624
+MobileNetV2,cpu,90,33.740362
+MobileNetV2,cpu,91,31.67204
+MobileNetV2,cpu,92,34.879898
+MobileNetV2,cpu,93,32.393657
+MobileNetV2,cpu,94,30.44605
+MobileNetV2,cpu,95,30.985911
+MobileNetV2,cpu,96,33.476968
+MobileNetV2,cpu,97,35.587941
+MobileNetV2,cpu,98,34.379889
+MobileNetV2,cpu,99,35.305649
+MobileNetV2,cpu,100,34.36307
+MobileNetV2,cpu,101,35.047926
+MobileNetV2,cpu,102,36.337493
+MobileNetV2,cpu,103,33.856581
+MobileNetV2,cpu,104,32.110552
+MobileNetV2,cpu,105,31.517106
+MobileNetV2,cpu,106,30.848159
+MobileNetV2,cpu,107,31.148968
+MobileNetV2,cpu,108,32.724515
+MobileNetV2,cpu,109,32.389764
+MobileNetV2,cpu,110,32.036878
+MobileNetV2,cpu,111,32.066224
+MobileNetV2,cpu,112,32.988018
+MobileNetV2,cpu,113,32.122099
+MobileNetV2,cpu,114,31.554173
+MobileNetV2,cpu,115,30.984776
+MobileNetV2,cpu,116,38.025693
+MobileNetV2,cpu,117,36.541706
+MobileNetV2,cpu,118,40.226116
+MobileNetV2,cpu,119,36.365245
+MobileNetV2,cpu,120,36.330455
+MobileNetV2,cpu,121,31.637806
+MobileNetV2,cpu,122,31.272813
+MobileNetV2,cpu,123,35.224812
+MobileNetV2,cpu,124,32.060252
+MobileNetV2,cpu,125,31.874072
+MobileNetV2,cpu,126,32.485653
+MobileNetV2,cpu,127,31.410777
+MobileNetV2,cpu,128,32.101341
+MobileNetV2,cpu,129,33.575424
+MobileNetV2,cpu,130,41.727619
+MobileNetV2,cpu,131,46.145948
+MobileNetV2,cpu,132,38.383627
+MobileNetV2,cpu,133,32.419418
+MobileNetV2,cpu,134,31.072941
+MobileNetV2,cpu,135,30.451598
+MobileNetV2,cpu,136,31.262112
+MobileNetV2,cpu,137,31.061579
+MobileNetV2,cpu,138,31.704088
+MobileNetV2,cpu,139,32.046286
+MobileNetV2,cpu,140,31.398138
+MobileNetV2,cpu,141,32.387031
+MobileNetV2,cpu,142,33.254663
+MobileNetV2,cpu,143,31.015797
+MobileNetV2,cpu,144,31.784648
+MobileNetV2,cpu,145,34.470781
+MobileNetV2,cpu,146,32.294223
+MobileNetV2,cpu,147,32.563122
+MobileNetV2,cpu,148,35.938235
+MobileNetV2,cpu,149,37.06673
+MobileNetV2,cpu,150,35.327586
+MobileNetV2,cpu,151,35.971578
+MobileNetV2,cpu,152,39.484791
+MobileNetV2,cpu,153,34.545857
+MobileNetV2,cpu,154,36.53946
+MobileNetV2,cpu,155,35.828171
+MobileNetV2,cpu,156,32.625321
+MobileNetV2,cpu,157,34.434337
+MobileNetV2,cpu,158,34.268861
+MobileNetV2,cpu,159,33.861232
+MobileNetV2,cpu,160,32.360036
+MobileNetV2,cpu,161,33.528054
+MobileNetV2,cpu,162,36.588859
+MobileNetV2,cpu,163,32.973612
+MobileNetV2,cpu,164,31.924085
+MobileNetV2,cpu,165,31.764659
+MobileNetV2,cpu,166,31.0838
+MobileNetV2,cpu,167,32.372023
+MobileNetV2,cpu,168,32.307637
+MobileNetV2,cpu,169,35.30207
+MobileNetV2,cpu,170,33.567474
+MobileNetV2,cpu,171,31.524479
+MobileNetV2,cpu,172,31.742023
+MobileNetV2,cpu,173,32.363085
+MobileNetV2,cpu,174,31.265126
+MobileNetV2,cpu,175,31.770701
+MobileNetV2,cpu,176,31.758421
+MobileNetV2,cpu,177,33.296288
+MobileNetV2,cpu,178,39.455519
+MobileNetV2,cpu,179,31.888773
+MobileNetV2,cpu,180,31.437332
+MobileNetV2,cpu,181,31.15186
+MobileNetV2,cpu,182,35.373175
+MobileNetV2,cpu,183,34.207361
+MobileNetV2,cpu,184,34.806524
+MobileNetV2,cpu,185,38.076179
+MobileNetV2,cpu,186,31.370935
+MobileNetV2,cpu,187,31.527091
+MobileNetV2,cpu,188,30.959989
+MobileNetV2,cpu,189,31.229612
+MobileNetV2,cpu,190,31.852786
+MobileNetV2,cpu,191,37.516902
+MobileNetV2,cpu,192,35.301366
+MobileNetV2,cpu,193,42.146779
+MobileNetV2,cpu,194,36.580164
+MobileNetV2,cpu,195,32.910723
+MobileNetV2,cpu,196,33.201177
+MobileNetV2,cpu,197,38.841234
+MobileNetV2,cpu,198,35.889036
+MobileNetV2,cpu,199,38.727779
+MobileNetV2,cpu,200,34.912296
+MobileNetV2,cuda:0,1,9.251324
+MobileNetV2,cuda:0,2,9.120536
+MobileNetV2,cuda:0,3,8.976783
+MobileNetV2,cuda:0,4,10.075614
+MobileNetV2,cuda:0,5,11.303011
+MobileNetV2,cuda:0,6,12.517292
+MobileNetV2,cuda:0,7,12.980344
+MobileNetV2,cuda:0,8,15.326538
+MobileNetV2,cuda:0,9,12.864571
+MobileNetV2,cuda:0,10,11.752508
+MobileNetV2,cuda:0,11,7.188378
+MobileNetV2,cuda:0,12,7.698184
+MobileNetV2,cuda:0,13,9.139251
+MobileNetV2,cuda:0,14,8.856401
+MobileNetV2,cuda:0,15,11.454785
+MobileNetV2,cuda:0,16,10.188653
+MobileNetV2,cuda:0,17,10.626623
+MobileNetV2,cuda:0,18,8.233826
+MobileNetV2,cuda:0,19,9.272004
+MobileNetV2,cuda:0,20,8.694153
+MobileNetV2,cuda:0,21,9.116691
+MobileNetV2,cuda:0,22,9.030082
+MobileNetV2,cuda:0,23,9.833026
+MobileNetV2,cuda:0,24,9.003306
+MobileNetV2,cuda:0,25,8.967045
+MobileNetV2,cuda:0,26,8.094226
+MobileNetV2,cuda:0,27,9.116042
+MobileNetV2,cuda:0,28,9.358656
+MobileNetV2,cuda:0,29,10.311433
+MobileNetV2,cuda:0,30,8.480498
+MobileNetV2,cuda:0,31,9.027299
+MobileNetV2,cuda:0,32,9.417332
+MobileNetV2,cuda:0,33,8.666059
+MobileNetV2,cuda:0,34,9.779152
+MobileNetV2,cuda:0,35,9.292279
+MobileNetV2,cuda:0,36,9.150482
+MobileNetV2,cuda:0,37,9.531749
+MobileNetV2,cuda:0,38,9.556708
+MobileNetV2,cuda:0,39,7.562314
+MobileNetV2,cuda:0,40,7.802114
+MobileNetV2,cuda:0,41,6.859584
+MobileNetV2,cuda:0,42,6.483839
+MobileNetV2,cuda:0,43,6.696072
+MobileNetV2,cuda:0,44,6.5505
+MobileNetV2,cuda:0,45,6.497208
+MobileNetV2,cuda:0,46,6.455955
+MobileNetV2,cuda:0,47,6.658238
+MobileNetV2,cuda:0,48,6.447847
+MobileNetV2,cuda:0,49,6.515781
+MobileNetV2,cuda:0,50,6.482092
+MobileNetV2,cuda:0,51,6.492289
+MobileNetV2,cuda:0,52,6.494286
+MobileNetV2,cuda:0,53,5.939378
+MobileNetV2,cuda:0,54,5.348486
+MobileNetV2,cuda:0,55,4.947738
+MobileNetV2,cuda:0,56,4.96325
+MobileNetV2,cuda:0,57,5.055814
+MobileNetV2,cuda:0,58,5.449555
+MobileNetV2,cuda:0,59,4.746742
+MobileNetV2,cuda:0,60,5.030308
+MobileNetV2,cuda:0,61,5.198016
+MobileNetV2,cuda:0,62,5.198449
+MobileNetV2,cuda:0,63,4.712878
+MobileNetV2,cuda:0,64,4.998644
+MobileNetV2,cuda:0,65,4.801006
+MobileNetV2,cuda:0,66,5.101589
+MobileNetV2,cuda:0,67,4.955856
+MobileNetV2,cuda:0,68,5.090317
+MobileNetV2,cuda:0,69,5.197384
+MobileNetV2,cuda:0,70,5.118893
+MobileNetV2,cuda:0,71,5.031712
+MobileNetV2,cuda:0,72,5.074745
+MobileNetV2,cuda:0,73,5.352564
+MobileNetV2,cuda:0,74,5.148307
+MobileNetV2,cuda:0,75,5.171117
+MobileNetV2,cuda:0,76,5.472416
+MobileNetV2,cuda:0,77,5.740376
+MobileNetV2,cuda:0,78,5.077656
+MobileNetV2,cuda:0,79,5.261866
+MobileNetV2,cuda:0,80,5.01201
+MobileNetV2,cuda:0,81,5.132651
+MobileNetV2,cuda:0,82,4.861019
+MobileNetV2,cuda:0,83,4.732706
+MobileNetV2,cuda:0,84,4.982841
+MobileNetV2,cuda:0,85,5.137973
+MobileNetV2,cuda:0,86,5.074473
+MobileNetV2,cuda:0,87,4.770138
+MobileNetV2,cuda:0,88,4.838435
+MobileNetV2,cuda:0,89,5.10268
+MobileNetV2,cuda:0,90,5.038449
+MobileNetV2,cuda:0,91,4.90573
+MobileNetV2,cuda:0,92,4.993451
+MobileNetV2,cuda:0,93,4.987662
+MobileNetV2,cuda:0,94,4.990082
+MobileNetV2,cuda:0,95,5.004062
+MobileNetV2,cuda:0,96,5.717065
+MobileNetV2,cuda:0,97,5.39281
+MobileNetV2,cuda:0,98,5.021908
+MobileNetV2,cuda:0,99,5.274883
+MobileNetV2,cuda:0,100,4.770743
+MobileNetV2,cuda:0,101,5.447149
+MobileNetV2,cuda:0,102,4.734948
+MobileNetV2,cuda:0,103,5.243037
+MobileNetV2,cuda:0,104,4.666636
+MobileNetV2,cuda:0,105,5.289212
+MobileNetV2,cuda:0,106,4.683229
+MobileNetV2,cuda:0,107,4.913989
+MobileNetV2,cuda:0,108,4.890046
+MobileNetV2,cuda:0,109,5.524587
+MobileNetV2,cuda:0,110,4.967477
+MobileNetV2,cuda:0,111,5.492908
+MobileNetV2,cuda:0,112,4.990907
+MobileNetV2,cuda:0,113,7.187646
+MobileNetV2,cuda:0,114,7.762363
+MobileNetV2,cuda:0,115,6.845574
+MobileNetV2,cuda:0,116,5.307898
+MobileNetV2,cuda:0,117,4.819148
+MobileNetV2,cuda:0,118,5.03056
+MobileNetV2,cuda:0,119,4.822135
+MobileNetV2,cuda:0,120,5.048762
+MobileNetV2,cuda:0,121,4.784155
+MobileNetV2,cuda:0,122,4.939601
+MobileNetV2,cuda:0,123,5.429704
+MobileNetV2,cuda:0,124,6.866839
+MobileNetV2,cuda:0,125,4.916793
+MobileNetV2,cuda:0,126,4.849045
+MobileNetV2,cuda:0,127,5.329113
+MobileNetV2,cuda:0,128,4.765034
+MobileNetV2,cuda:0,129,4.899129
+MobileNetV2,cuda:0,130,4.742914
+MobileNetV2,cuda:0,131,5.129974
+MobileNetV2,cuda:0,132,4.878929
+MobileNetV2,cuda:0,133,4.837777
+MobileNetV2,cuda:0,134,5.092937
+MobileNetV2,cuda:0,135,5.482917
+MobileNetV2,cuda:0,136,4.85678
+MobileNetV2,cuda:0,137,5.418349
+MobileNetV2,cuda:0,138,4.812799
+MobileNetV2,cuda:0,139,5.242249
+MobileNetV2,cuda:0,140,5.017663
+MobileNetV2,cuda:0,141,4.884794
+MobileNetV2,cuda:0,142,5.134338
+MobileNetV2,cuda:0,143,5.229213
+MobileNetV2,cuda:0,144,4.894103
+MobileNetV2,cuda:0,145,4.917684
+MobileNetV2,cuda:0,146,4.756027
+MobileNetV2,cuda:0,147,5.309464
+MobileNetV2,cuda:0,148,4.805082
+MobileNetV2,cuda:0,149,4.877133
+MobileNetV2,cuda:0,150,4.690336
+MobileNetV2,cuda:0,151,5.134641
+MobileNetV2,cuda:0,152,4.811433
+MobileNetV2,cuda:0,153,5.109189
+MobileNetV2,cuda:0,154,4.860091
+MobileNetV2,cuda:0,155,5.188224
+MobileNetV2,cuda:0,156,4.87304
+MobileNetV2,cuda:0,157,4.848807
+MobileNetV2,cuda:0,158,4.754429
+MobileNetV2,cuda:0,159,5.28488
+MobileNetV2,cuda:0,160,5.213664
+MobileNetV2,cuda:0,161,5.61108
+MobileNetV2,cuda:0,162,5.062012
+MobileNetV2,cuda:0,163,5.178559
+MobileNetV2,cuda:0,164,4.941628
+MobileNetV2,cuda:0,165,6.051639
+MobileNetV2,cuda:0,166,5.406917
+MobileNetV2,cuda:0,167,5.525332
+MobileNetV2,cuda:0,168,4.772644
+MobileNetV2,cuda:0,169,4.878743
+MobileNetV2,cuda:0,170,4.907463
+MobileNetV2,cuda:0,171,5.21218
+MobileNetV2,cuda:0,172,4.743675
+MobileNetV2,cuda:0,173,5.203599
+MobileNetV2,cuda:0,174,5.194034
+MobileNetV2,cuda:0,175,5.181626
+MobileNetV2,cuda:0,176,4.711891
+MobileNetV2,cuda:0,177,5.696268
+MobileNetV2,cuda:0,178,5.034435
+MobileNetV2,cuda:0,179,8.363585
+MobileNetV2,cuda:0,180,9.251928
+MobileNetV2,cuda:0,181,9.411667
+MobileNetV2,cuda:0,182,10.121854
+MobileNetV2,cuda:0,183,5.851701
+MobileNetV2,cuda:0,184,4.995637
+MobileNetV2,cuda:0,185,4.985105
+MobileNetV2,cuda:0,186,4.925506
+MobileNetV2,cuda:0,187,5.43139
+MobileNetV2,cuda:0,188,4.852021
+MobileNetV2,cuda:0,189,5.386371
+MobileNetV2,cuda:0,190,5.380804
+MobileNetV2,cuda:0,191,5.232954
+MobileNetV2,cuda:0,192,4.84396
+MobileNetV2,cuda:0,193,5.154592
+MobileNetV2,cuda:0,194,5.234475
+MobileNetV2,cuda:0,195,5.177201
+MobileNetV2,cuda:0,196,4.76673
+MobileNetV2,cuda:0,197,5.239578
+MobileNetV2,cuda:0,198,5.08846
+MobileNetV2,cuda:0,199,5.117791
+MobileNetV2,cuda:0,200,4.716198
+ShuffleNetV2 0.5x,cpu,1,17.05114
+ShuffleNetV2 0.5x,cpu,2,12.888097
+ShuffleNetV2 0.5x,cpu,3,11.630153
+ShuffleNetV2 0.5x,cpu,4,11.808269
+ShuffleNetV2 0.5x,cpu,5,11.543448
+ShuffleNetV2 0.5x,cpu,6,12.062978
+ShuffleNetV2 0.5x,cpu,7,12.209363
+ShuffleNetV2 0.5x,cpu,8,12.051387
+ShuffleNetV2 0.5x,cpu,9,14.214147
+ShuffleNetV2 0.5x,cpu,10,11.827973
+ShuffleNetV2 0.5x,cpu,11,11.149569
+ShuffleNetV2 0.5x,cpu,12,11.93552
+ShuffleNetV2 0.5x,cpu,13,11.37825
+ShuffleNetV2 0.5x,cpu,14,11.541135
+ShuffleNetV2 0.5x,cpu,15,11.999285
+ShuffleNetV2 0.5x,cpu,16,11.34658
+ShuffleNetV2 0.5x,cpu,17,12.339398
+ShuffleNetV2 0.5x,cpu,18,11.945854
+ShuffleNetV2 0.5x,cpu,19,11.759453
+ShuffleNetV2 0.5x,cpu,20,11.515036
+ShuffleNetV2 0.5x,cpu,21,11.579549
+ShuffleNetV2 0.5x,cpu,22,11.501844
+ShuffleNetV2 0.5x,cpu,23,11.767713
+ShuffleNetV2 0.5x,cpu,24,12.445234
+ShuffleNetV2 0.5x,cpu,25,12.303819
+ShuffleNetV2 0.5x,cpu,26,11.850668
+ShuffleNetV2 0.5x,cpu,27,11.908773
+ShuffleNetV2 0.5x,cpu,28,14.356502
+ShuffleNetV2 0.5x,cpu,29,11.999735
+ShuffleNetV2 0.5x,cpu,30,11.362227
+ShuffleNetV2 0.5x,cpu,31,11.557463
+ShuffleNetV2 0.5x,cpu,32,12.866886
+ShuffleNetV2 0.5x,cpu,33,12.204107
+ShuffleNetV2 0.5x,cpu,34,12.236025
+ShuffleNetV2 0.5x,cpu,35,12.023858
+ShuffleNetV2 0.5x,cpu,36,11.300003
+ShuffleNetV2 0.5x,cpu,37,12.300287
+ShuffleNetV2 0.5x,cpu,38,11.4591
+ShuffleNetV2 0.5x,cpu,39,12.196617
+ShuffleNetV2 0.5x,cpu,40,12.127908
+ShuffleNetV2 0.5x,cpu,41,11.373397
+ShuffleNetV2 0.5x,cpu,42,12.77753
+ShuffleNetV2 0.5x,cpu,43,11.542214
+ShuffleNetV2 0.5x,cpu,44,11.820807
+ShuffleNetV2 0.5x,cpu,45,11.936322
+ShuffleNetV2 0.5x,cpu,46,11.406748
+ShuffleNetV2 0.5x,cpu,47,12.15572
+ShuffleNetV2 0.5x,cpu,48,12.441231
+ShuffleNetV2 0.5x,cpu,49,16.390433
+ShuffleNetV2 0.5x,cpu,50,14.947893
+ShuffleNetV2 0.5x,cpu,51,11.861239
+ShuffleNetV2 0.5x,cpu,52,11.676666
+ShuffleNetV2 0.5x,cpu,53,11.98883
+ShuffleNetV2 0.5x,cpu,54,11.616488
+ShuffleNetV2 0.5x,cpu,55,11.48801
+ShuffleNetV2 0.5x,cpu,56,11.272782
+ShuffleNetV2 0.5x,cpu,57,11.281579
+ShuffleNetV2 0.5x,cpu,58,11.493672
+ShuffleNetV2 0.5x,cpu,59,12.639631
+ShuffleNetV2 0.5x,cpu,60,12.01893
+ShuffleNetV2 0.5x,cpu,61,10.999395
+ShuffleNetV2 0.5x,cpu,62,11.649699
+ShuffleNetV2 0.5x,cpu,63,11.840942
+ShuffleNetV2 0.5x,cpu,64,11.842213
+ShuffleNetV2 0.5x,cpu,65,11.351594
+ShuffleNetV2 0.5x,cpu,66,11.336192
+ShuffleNetV2 0.5x,cpu,67,12.001819
+ShuffleNetV2 0.5x,cpu,68,11.437314
+ShuffleNetV2 0.5x,cpu,69,11.679551
+ShuffleNetV2 0.5x,cpu,70,12.215597
+ShuffleNetV2 0.5x,cpu,71,11.234811
+ShuffleNetV2 0.5x,cpu,72,12.917227
+ShuffleNetV2 0.5x,cpu,73,12.439958
+ShuffleNetV2 0.5x,cpu,74,11.474208
+ShuffleNetV2 0.5x,cpu,75,11.707674
+ShuffleNetV2 0.5x,cpu,76,11.694883
+ShuffleNetV2 0.5x,cpu,77,11.282659
+ShuffleNetV2 0.5x,cpu,78,11.186837
+ShuffleNetV2 0.5x,cpu,79,12.018631
+ShuffleNetV2 0.5x,cpu,80,11.998297
+ShuffleNetV2 0.5x,cpu,81,12.023492
+ShuffleNetV2 0.5x,cpu,82,11.364192
+ShuffleNetV2 0.5x,cpu,83,11.667867
+ShuffleNetV2 0.5x,cpu,84,13.081074
+ShuffleNetV2 0.5x,cpu,85,18.698855
+ShuffleNetV2 0.5x,cpu,86,20.187555
+ShuffleNetV2 0.5x,cpu,87,15.264135
+ShuffleNetV2 0.5x,cpu,88,12.437883
+ShuffleNetV2 0.5x,cpu,89,12.139246
+ShuffleNetV2 0.5x,cpu,90,11.869837
+ShuffleNetV2 0.5x,cpu,91,14.327762
+ShuffleNetV2 0.5x,cpu,92,12.240059
+ShuffleNetV2 0.5x,cpu,93,10.885588
+ShuffleNetV2 0.5x,cpu,94,11.48405
+ShuffleNetV2 0.5x,cpu,95,11.352572
+ShuffleNetV2 0.5x,cpu,96,11.441815
+ShuffleNetV2 0.5x,cpu,97,11.84391
+ShuffleNetV2 0.5x,cpu,98,11.159437
+ShuffleNetV2 0.5x,cpu,99,12.024734
+ShuffleNetV2 0.5x,cpu,100,13.079923
+ShuffleNetV2 0.5x,cpu,101,11.351113
+ShuffleNetV2 0.5x,cpu,102,12.052744
+ShuffleNetV2 0.5x,cpu,103,12.220934
+ShuffleNetV2 0.5x,cpu,104,12.028679
+ShuffleNetV2 0.5x,cpu,105,11.457596
+ShuffleNetV2 0.5x,cpu,106,12.819677
+ShuffleNetV2 0.5x,cpu,107,13.257708
+ShuffleNetV2 0.5x,cpu,108,13.468861
+ShuffleNetV2 0.5x,cpu,109,13.011812
+ShuffleNetV2 0.5x,cpu,110,12.96213
+ShuffleNetV2 0.5x,cpu,111,13.034779
+ShuffleNetV2 0.5x,cpu,112,12.822172
+ShuffleNetV2 0.5x,cpu,113,12.953498
+ShuffleNetV2 0.5x,cpu,114,13.573316
+ShuffleNetV2 0.5x,cpu,115,12.869824
+ShuffleNetV2 0.5x,cpu,116,11.84301
+ShuffleNetV2 0.5x,cpu,117,11.733687
+ShuffleNetV2 0.5x,cpu,118,12.857678
+ShuffleNetV2 0.5x,cpu,119,12.811063
+ShuffleNetV2 0.5x,cpu,120,13.032365
+ShuffleNetV2 0.5x,cpu,121,11.772157
+ShuffleNetV2 0.5x,cpu,122,11.077903
+ShuffleNetV2 0.5x,cpu,123,11.951328
+ShuffleNetV2 0.5x,cpu,124,12.002512
+ShuffleNetV2 0.5x,cpu,125,11.86299
+ShuffleNetV2 0.5x,cpu,126,11.284726
+ShuffleNetV2 0.5x,cpu,127,11.563045
+ShuffleNetV2 0.5x,cpu,128,11.661712
+ShuffleNetV2 0.5x,cpu,129,12.828426
+ShuffleNetV2 0.5x,cpu,130,16.320966
+ShuffleNetV2 0.5x,cpu,131,15.695134
+ShuffleNetV2 0.5x,cpu,132,11.586609
+ShuffleNetV2 0.5x,cpu,133,12.001493
+ShuffleNetV2 0.5x,cpu,134,11.197538
+ShuffleNetV2 0.5x,cpu,135,13.53657
+ShuffleNetV2 0.5x,cpu,136,11.663317
+ShuffleNetV2 0.5x,cpu,137,11.983296
+ShuffleNetV2 0.5x,cpu,138,14.293867
+ShuffleNetV2 0.5x,cpu,139,12.223556
+ShuffleNetV2 0.5x,cpu,140,11.441255
+ShuffleNetV2 0.5x,cpu,141,11.591633
+ShuffleNetV2 0.5x,cpu,142,11.633945
+ShuffleNetV2 0.5x,cpu,143,11.520154
+ShuffleNetV2 0.5x,cpu,144,11.425619
+ShuffleNetV2 0.5x,cpu,145,11.737354
+ShuffleNetV2 0.5x,cpu,146,11.250978
+ShuffleNetV2 0.5x,cpu,147,12.711771
+ShuffleNetV2 0.5x,cpu,148,11.686733
+ShuffleNetV2 0.5x,cpu,149,11.301838
+ShuffleNetV2 0.5x,cpu,150,11.779585
+ShuffleNetV2 0.5x,cpu,151,11.570042
+ShuffleNetV2 0.5x,cpu,152,11.564964
+ShuffleNetV2 0.5x,cpu,153,13.108843
+ShuffleNetV2 0.5x,cpu,154,11.418326
+ShuffleNetV2 0.5x,cpu,155,11.091793
+ShuffleNetV2 0.5x,cpu,156,12.519597
+ShuffleNetV2 0.5x,cpu,157,11.483576
+ShuffleNetV2 0.5x,cpu,158,11.65109
+ShuffleNetV2 0.5x,cpu,159,11.748993
+ShuffleNetV2 0.5x,cpu,160,11.499196
+ShuffleNetV2 0.5x,cpu,161,11.697028
+ShuffleNetV2 0.5x,cpu,162,11.287447
+ShuffleNetV2 0.5x,cpu,163,11.707363
+ShuffleNetV2 0.5x,cpu,164,11.822948
+ShuffleNetV2 0.5x,cpu,165,12.275635
+ShuffleNetV2 0.5x,cpu,166,12.175425
+ShuffleNetV2 0.5x,cpu,167,12.18487
+ShuffleNetV2 0.5x,cpu,168,11.657963
+ShuffleNetV2 0.5x,cpu,169,15.17043
+ShuffleNetV2 0.5x,cpu,170,19.622842
+ShuffleNetV2 0.5x,cpu,171,19.095942
+ShuffleNetV2 0.5x,cpu,172,13.363317
+ShuffleNetV2 0.5x,cpu,173,11.945733
+ShuffleNetV2 0.5x,cpu,174,11.564615
+ShuffleNetV2 0.5x,cpu,175,12.096793
+ShuffleNetV2 0.5x,cpu,176,11.669268
+ShuffleNetV2 0.5x,cpu,177,11.962237
+ShuffleNetV2 0.5x,cpu,178,12.207451
+ShuffleNetV2 0.5x,cpu,179,11.816238
+ShuffleNetV2 0.5x,cpu,180,11.459242
+ShuffleNetV2 0.5x,cpu,181,12.358929
+ShuffleNetV2 0.5x,cpu,182,11.629564
+ShuffleNetV2 0.5x,cpu,183,12.113089
+ShuffleNetV2 0.5x,cpu,184,11.58774
+ShuffleNetV2 0.5x,cpu,185,11.498045
+ShuffleNetV2 0.5x,cpu,186,12.231416
+ShuffleNetV2 0.5x,cpu,187,12.110342
+ShuffleNetV2 0.5x,cpu,188,12.91476
+ShuffleNetV2 0.5x,cpu,189,11.319546
+ShuffleNetV2 0.5x,cpu,190,11.847209
+ShuffleNetV2 0.5x,cpu,191,11.734716
+ShuffleNetV2 0.5x,cpu,192,11.20293
+ShuffleNetV2 0.5x,cpu,193,11.851245
+ShuffleNetV2 0.5x,cpu,194,11.590414
+ShuffleNetV2 0.5x,cpu,195,11.611972
+ShuffleNetV2 0.5x,cpu,196,12.172762
+ShuffleNetV2 0.5x,cpu,197,12.114705
+ShuffleNetV2 0.5x,cpu,198,11.989357
+ShuffleNetV2 0.5x,cpu,199,11.85726
+ShuffleNetV2 0.5x,cpu,200,11.492344
+ShuffleNetV2 0.5x,cuda:0,1,5.992449
+ShuffleNetV2 0.5x,cuda:0,2,6.159188
+ShuffleNetV2 0.5x,cuda:0,3,6.000979
+ShuffleNetV2 0.5x,cuda:0,4,6.075485
+ShuffleNetV2 0.5x,cuda:0,5,6.406484
+ShuffleNetV2 0.5x,cuda:0,6,5.902342
+ShuffleNetV2 0.5x,cuda:0,7,5.664414
+ShuffleNetV2 0.5x,cuda:0,8,5.925397
+ShuffleNetV2 0.5x,cuda:0,9,5.826468
+ShuffleNetV2 0.5x,cuda:0,10,7.14157
+ShuffleNetV2 0.5x,cuda:0,11,6.428919
+ShuffleNetV2 0.5x,cuda:0,12,5.789274
+ShuffleNetV2 0.5x,cuda:0,13,5.773602
+ShuffleNetV2 0.5x,cuda:0,14,5.767674
+ShuffleNetV2 0.5x,cuda:0,15,6.874669
+ShuffleNetV2 0.5x,cuda:0,16,6.296829
+ShuffleNetV2 0.5x,cuda:0,17,6.226113
+ShuffleNetV2 0.5x,cuda:0,18,6.271148
+ShuffleNetV2 0.5x,cuda:0,19,6.139681
+ShuffleNetV2 0.5x,cuda:0,20,5.729232
+ShuffleNetV2 0.5x,cuda:0,21,6.187532
+ShuffleNetV2 0.5x,cuda:0,22,6.325909
+ShuffleNetV2 0.5x,cuda:0,23,5.600303
+ShuffleNetV2 0.5x,cuda:0,24,5.929382
+ShuffleNetV2 0.5x,cuda:0,25,7.404133
+ShuffleNetV2 0.5x,cuda:0,26,6.47815
+ShuffleNetV2 0.5x,cuda:0,27,6.011709
+ShuffleNetV2 0.5x,cuda:0,28,5.890277
+ShuffleNetV2 0.5x,cuda:0,29,5.89576
+ShuffleNetV2 0.5x,cuda:0,30,5.914419
+ShuffleNetV2 0.5x,cuda:0,31,6.171597
+ShuffleNetV2 0.5x,cuda:0,32,6.460237
+ShuffleNetV2 0.5x,cuda:0,33,5.823399
+ShuffleNetV2 0.5x,cuda:0,34,6.226382
+ShuffleNetV2 0.5x,cuda:0,35,6.145381
+ShuffleNetV2 0.5x,cuda:0,36,5.828329
+ShuffleNetV2 0.5x,cuda:0,37,5.809445
+ShuffleNetV2 0.5x,cuda:0,38,6.16205
+ShuffleNetV2 0.5x,cuda:0,39,5.965426
+ShuffleNetV2 0.5x,cuda:0,40,5.788971
+ShuffleNetV2 0.5x,cuda:0,41,6.113555
+ShuffleNetV2 0.5x,cuda:0,42,5.912725
+ShuffleNetV2 0.5x,cuda:0,43,5.595349
+ShuffleNetV2 0.5x,cuda:0,44,6.019261
+ShuffleNetV2 0.5x,cuda:0,45,6.042086
+ShuffleNetV2 0.5x,cuda:0,46,5.639331
+ShuffleNetV2 0.5x,cuda:0,47,5.879675
+ShuffleNetV2 0.5x,cuda:0,48,7.555434
+ShuffleNetV2 0.5x,cuda:0,49,9.889164
+ShuffleNetV2 0.5x,cuda:0,50,12.237595
+ShuffleNetV2 0.5x,cuda:0,51,11.603009
+ShuffleNetV2 0.5x,cuda:0,52,8.059268
+ShuffleNetV2 0.5x,cuda:0,53,6.143714
+ShuffleNetV2 0.5x,cuda:0,54,5.95698
+ShuffleNetV2 0.5x,cuda:0,55,6.439774
+ShuffleNetV2 0.5x,cuda:0,56,6.238784
+ShuffleNetV2 0.5x,cuda:0,57,5.914743
+ShuffleNetV2 0.5x,cuda:0,58,5.973282
+ShuffleNetV2 0.5x,cuda:0,59,5.996405
+ShuffleNetV2 0.5x,cuda:0,60,5.912302
+ShuffleNetV2 0.5x,cuda:0,61,6.337663
+ShuffleNetV2 0.5x,cuda:0,62,6.132795
+ShuffleNetV2 0.5x,cuda:0,63,6.03371
+ShuffleNetV2 0.5x,cuda:0,64,6.221195
+ShuffleNetV2 0.5x,cuda:0,65,6.00813
+ShuffleNetV2 0.5x,cuda:0,66,5.631753
+ShuffleNetV2 0.5x,cuda:0,67,6.140403
+ShuffleNetV2 0.5x,cuda:0,68,6.55085
+ShuffleNetV2 0.5x,cuda:0,69,6.050127
+ShuffleNetV2 0.5x,cuda:0,70,6.169462
+ShuffleNetV2 0.5x,cuda:0,71,6.07886
+ShuffleNetV2 0.5x,cuda:0,72,5.900568
+ShuffleNetV2 0.5x,cuda:0,73,5.73077
+ShuffleNetV2 0.5x,cuda:0,74,5.774027
+ShuffleNetV2 0.5x,cuda:0,75,6.490513
+ShuffleNetV2 0.5x,cuda:0,76,5.639431
+ShuffleNetV2 0.5x,cuda:0,77,6.036853
+ShuffleNetV2 0.5x,cuda:0,78,6.465239
+ShuffleNetV2 0.5x,cuda:0,79,5.972105
+ShuffleNetV2 0.5x,cuda:0,80,5.970395
+ShuffleNetV2 0.5x,cuda:0,81,5.99454
+ShuffleNetV2 0.5x,cuda:0,82,5.820839
+ShuffleNetV2 0.5x,cuda:0,83,5.986373
+ShuffleNetV2 0.5x,cuda:0,84,5.838545
+ShuffleNetV2 0.5x,cuda:0,85,6.138631
+ShuffleNetV2 0.5x,cuda:0,86,5.713822
+ShuffleNetV2 0.5x,cuda:0,87,6.132634
+ShuffleNetV2 0.5x,cuda:0,88,6.120273
+ShuffleNetV2 0.5x,cuda:0,89,5.960588
+ShuffleNetV2 0.5x,cuda:0,90,6.64939
+ShuffleNetV2 0.5x,cuda:0,91,6.26571
+ShuffleNetV2 0.5x,cuda:0,92,5.814443
+ShuffleNetV2 0.5x,cuda:0,93,6.055857
+ShuffleNetV2 0.5x,cuda:0,94,6.217352
+ShuffleNetV2 0.5x,cuda:0,95,7.038246
+ShuffleNetV2 0.5x,cuda:0,96,6.046096
+ShuffleNetV2 0.5x,cuda:0,97,6.010829
+ShuffleNetV2 0.5x,cuda:0,98,6.074906
+ShuffleNetV2 0.5x,cuda:0,99,5.699655
+ShuffleNetV2 0.5x,cuda:0,100,5.794487
+ShuffleNetV2 0.5x,cuda:0,101,6.294519
+ShuffleNetV2 0.5x,cuda:0,102,5.861146
+ShuffleNetV2 0.5x,cuda:0,103,5.97311
+ShuffleNetV2 0.5x,cuda:0,104,6.03382
+ShuffleNetV2 0.5x,cuda:0,105,5.856916
+ShuffleNetV2 0.5x,cuda:0,106,5.719788
+ShuffleNetV2 0.5x,cuda:0,107,5.709784
+ShuffleNetV2 0.5x,cuda:0,108,6.225231
+ShuffleNetV2 0.5x,cuda:0,109,5.837531
+ShuffleNetV2 0.5x,cuda:0,110,5.901842
+ShuffleNetV2 0.5x,cuda:0,111,6.491125
+ShuffleNetV2 0.5x,cuda:0,112,5.861326
+ShuffleNetV2 0.5x,cuda:0,113,6.80147
+ShuffleNetV2 0.5x,cuda:0,114,6.456995
+ShuffleNetV2 0.5x,cuda:0,115,6.458999
+ShuffleNetV2 0.5x,cuda:0,116,6.023697
+ShuffleNetV2 0.5x,cuda:0,117,6.65976
+ShuffleNetV2 0.5x,cuda:0,118,5.883202
+ShuffleNetV2 0.5x,cuda:0,119,5.700386
+ShuffleNetV2 0.5x,cuda:0,120,6.178717
+ShuffleNetV2 0.5x,cuda:0,121,7.290157
+ShuffleNetV2 0.5x,cuda:0,122,6.881125
+ShuffleNetV2 0.5x,cuda:0,123,7.232209
+ShuffleNetV2 0.5x,cuda:0,124,9.483229
+ShuffleNetV2 0.5x,cuda:0,125,10.79431
+ShuffleNetV2 0.5x,cuda:0,126,7.020944
+ShuffleNetV2 0.5x,cuda:0,127,6.527228
+ShuffleNetV2 0.5x,cuda:0,128,6.275731
+ShuffleNetV2 0.5x,cuda:0,129,6.502241
+ShuffleNetV2 0.5x,cuda:0,130,5.896202
+ShuffleNetV2 0.5x,cuda:0,131,6.513821
+ShuffleNetV2 0.5x,cuda:0,132,7.371367
+ShuffleNetV2 0.5x,cuda:0,133,6.275738
+ShuffleNetV2 0.5x,cuda:0,134,6.57154
+ShuffleNetV2 0.5x,cuda:0,135,6.352158
+ShuffleNetV2 0.5x,cuda:0,136,6.288597
+ShuffleNetV2 0.5x,cuda:0,137,6.247805
+ShuffleNetV2 0.5x,cuda:0,138,6.518946
+ShuffleNetV2 0.5x,cuda:0,139,5.894392
+ShuffleNetV2 0.5x,cuda:0,140,5.995663
+ShuffleNetV2 0.5x,cuda:0,141,6.861998
+ShuffleNetV2 0.5x,cuda:0,142,6.667622
+ShuffleNetV2 0.5x,cuda:0,143,6.671473
+ShuffleNetV2 0.5x,cuda:0,144,6.694586
+ShuffleNetV2 0.5x,cuda:0,145,6.030932
+ShuffleNetV2 0.5x,cuda:0,146,6.029399
+ShuffleNetV2 0.5x,cuda:0,147,6.494458
+ShuffleNetV2 0.5x,cuda:0,148,6.372099
+ShuffleNetV2 0.5x,cuda:0,149,6.358419
+ShuffleNetV2 0.5x,cuda:0,150,6.375941
+ShuffleNetV2 0.5x,cuda:0,151,6.395579
+ShuffleNetV2 0.5x,cuda:0,152,6.603612
+ShuffleNetV2 0.5x,cuda:0,153,6.485981
+ShuffleNetV2 0.5x,cuda:0,154,6.514323
+ShuffleNetV2 0.5x,cuda:0,155,6.589534
+ShuffleNetV2 0.5x,cuda:0,156,6.563858
+ShuffleNetV2 0.5x,cuda:0,157,6.392912
+ShuffleNetV2 0.5x,cuda:0,158,6.96715
+ShuffleNetV2 0.5x,cuda:0,159,6.531833
+ShuffleNetV2 0.5x,cuda:0,160,6.612886
+ShuffleNetV2 0.5x,cuda:0,161,6.513655
+ShuffleNetV2 0.5x,cuda:0,162,6.809198
+ShuffleNetV2 0.5x,cuda:0,163,6.557716
+ShuffleNetV2 0.5x,cuda:0,164,6.428931
+ShuffleNetV2 0.5x,cuda:0,165,7.29628
+ShuffleNetV2 0.5x,cuda:0,166,6.67235
+ShuffleNetV2 0.5x,cuda:0,167,8.022822
+ShuffleNetV2 0.5x,cuda:0,168,6.578724
+ShuffleNetV2 0.5x,cuda:0,169,6.334084
+ShuffleNetV2 0.5x,cuda:0,170,6.452203
+ShuffleNetV2 0.5x,cuda:0,171,6.37184
+ShuffleNetV2 0.5x,cuda:0,172,6.754245
+ShuffleNetV2 0.5x,cuda:0,173,6.569787
+ShuffleNetV2 0.5x,cuda:0,174,6.062978
+ShuffleNetV2 0.5x,cuda:0,175,6.281621
+ShuffleNetV2 0.5x,cuda:0,176,5.884488
+ShuffleNetV2 0.5x,cuda:0,177,6.508109
+ShuffleNetV2 0.5x,cuda:0,178,6.533961
+ShuffleNetV2 0.5x,cuda:0,179,6.175766
+ShuffleNetV2 0.5x,cuda:0,180,6.164999
+ShuffleNetV2 0.5x,cuda:0,181,6.563473
+ShuffleNetV2 0.5x,cuda:0,182,6.211508
+ShuffleNetV2 0.5x,cuda:0,183,6.042452
+ShuffleNetV2 0.5x,cuda:0,184,6.21573
+ShuffleNetV2 0.5x,cuda:0,185,6.253264
+ShuffleNetV2 0.5x,cuda:0,186,6.399744
+ShuffleNetV2 0.5x,cuda:0,187,6.668423
+ShuffleNetV2 0.5x,cuda:0,188,6.423161
+ShuffleNetV2 0.5x,cuda:0,189,6.771426
+ShuffleNetV2 0.5x,cuda:0,190,6.6836
+ShuffleNetV2 0.5x,cuda:0,191,6.702156
+ShuffleNetV2 0.5x,cuda:0,192,6.233579
+ShuffleNetV2 0.5x,cuda:0,193,6.447801
+ShuffleNetV2 0.5x,cuda:0,194,6.473819
+ShuffleNetV2 0.5x,cuda:0,195,6.149811
+ShuffleNetV2 0.5x,cuda:0,196,6.31234
+ShuffleNetV2 0.5x,cuda:0,197,6.66844
+ShuffleNetV2 0.5x,cuda:0,198,6.562671
+ShuffleNetV2 0.5x,cuda:0,199,6.639093
+ShuffleNetV2 0.5x,cuda:0,200,6.540087
+EfficientNet-B0,cpu,1,35.044825
+EfficientNet-B0,cpu,2,35.979324
+EfficientNet-B0,cpu,3,35.185304
+EfficientNet-B0,cpu,4,34.172091
+EfficientNet-B0,cpu,5,34.259823
+EfficientNet-B0,cpu,6,36.295435
+EfficientNet-B0,cpu,7,45.549635
+EfficientNet-B0,cpu,8,36.96668
+EfficientNet-B0,cpu,9,35.941524
+EfficientNet-B0,cpu,10,36.03288
+EfficientNet-B0,cpu,11,36.633963
+EfficientNet-B0,cpu,12,35.283323
+EfficientNet-B0,cpu,13,35.913957
+EfficientNet-B0,cpu,14,36.42912
+EfficientNet-B0,cpu,15,39.426195
+EfficientNet-B0,cpu,16,34.396728
+EfficientNet-B0,cpu,17,36.64278
+EfficientNet-B0,cpu,18,35.901304
+EfficientNet-B0,cpu,19,35.211907
+EfficientNet-B0,cpu,20,34.388548
+EfficientNet-B0,cpu,21,34.836318
+EfficientNet-B0,cpu,22,36.378368
+EfficientNet-B0,cpu,23,34.727551
+EfficientNet-B0,cpu,24,35.598539
+EfficientNet-B0,cpu,25,35.254632
+EfficientNet-B0,cpu,26,47.818847
+EfficientNet-B0,cpu,27,40.547851
+EfficientNet-B0,cpu,28,35.571016
+EfficientNet-B0,cpu,29,36.230305
+EfficientNet-B0,cpu,30,35.416604
+EfficientNet-B0,cpu,31,33.795108
+EfficientNet-B0,cpu,32,36.827124
+EfficientNet-B0,cpu,33,35.707323
+EfficientNet-B0,cpu,34,43.976126
+EfficientNet-B0,cpu,35,35.583082
+EfficientNet-B0,cpu,36,34.987692
+EfficientNet-B0,cpu,37,33.980001
+EfficientNet-B0,cpu,38,34.535036
+EfficientNet-B0,cpu,39,34.765842
+EfficientNet-B0,cpu,40,35.756026
+EfficientNet-B0,cpu,41,36.084316
+EfficientNet-B0,cpu,42,36.137349
+EfficientNet-B0,cpu,43,35.770972
+EfficientNet-B0,cpu,44,34.226912
+EfficientNet-B0,cpu,45,35.116386
+EfficientNet-B0,cpu,46,36.159915
+EfficientNet-B0,cpu,47,37.150853
+EfficientNet-B0,cpu,48,40.848483
+EfficientNet-B0,cpu,49,35.077851
+EfficientNet-B0,cpu,50,37.847428
+EfficientNet-B0,cpu,51,34.910007
+EfficientNet-B0,cpu,52,35.516076
+EfficientNet-B0,cpu,53,42.907301
+EfficientNet-B0,cpu,54,63.603748
+EfficientNet-B0,cpu,55,63.092839
+EfficientNet-B0,cpu,56,56.479925
+EfficientNet-B0,cpu,57,53.984259
+EfficientNet-B0,cpu,58,50.496114
+EfficientNet-B0,cpu,59,50.423121
+EfficientNet-B0,cpu,60,50.845763
+EfficientNet-B0,cpu,61,46.37251
+EfficientNet-B0,cpu,62,47.444447
+EfficientNet-B0,cpu,63,47.415791
+EfficientNet-B0,cpu,64,45.468629
+EfficientNet-B0,cpu,65,45.468249
+EfficientNet-B0,cpu,66,50.945303
+EfficientNet-B0,cpu,67,46.427062
+EfficientNet-B0,cpu,68,47.679636
+EfficientNet-B0,cpu,69,47.307751
+EfficientNet-B0,cpu,70,48.181479
+EfficientNet-B0,cpu,71,46.288837
+EfficientNet-B0,cpu,72,47.080526
+EfficientNet-B0,cpu,73,46.551927
+EfficientNet-B0,cpu,74,47.265395
+EfficientNet-B0,cpu,75,47.844779
+EfficientNet-B0,cpu,76,54.438395
+EfficientNet-B0,cpu,77,50.299975
+EfficientNet-B0,cpu,78,49.326028
+EfficientNet-B0,cpu,79,51.794155
+EfficientNet-B0,cpu,80,47.468294
+EfficientNet-B0,cpu,81,49.761454
+EfficientNet-B0,cpu,82,49.44212
+EfficientNet-B0,cpu,83,45.912545
+EfficientNet-B0,cpu,84,46.462744
+EfficientNet-B0,cpu,85,47.424915
+EfficientNet-B0,cpu,86,48.989052
+EfficientNet-B0,cpu,87,44.909982
+EfficientNet-B0,cpu,88,45.639577
+EfficientNet-B0,cpu,89,45.292942
+EfficientNet-B0,cpu,90,44.214628
+EfficientNet-B0,cpu,91,43.580744
+EfficientNet-B0,cpu,92,46.831392
+EfficientNet-B0,cpu,93,47.772246
+EfficientNet-B0,cpu,94,46.005151
+EfficientNet-B0,cpu,95,45.46595
+EfficientNet-B0,cpu,96,47.151677
+EfficientNet-B0,cpu,97,48.069455
+EfficientNet-B0,cpu,98,47.737296
+EfficientNet-B0,cpu,99,53.61706
+EfficientNet-B0,cpu,100,57.842361
+EfficientNet-B0,cpu,101,61.517177
+EfficientNet-B0,cpu,102,50.403731
+EfficientNet-B0,cpu,103,53.226452
+EfficientNet-B0,cpu,104,52.187475
+EfficientNet-B0,cpu,105,47.31086
+EfficientNet-B0,cpu,106,48.322834
+EfficientNet-B0,cpu,107,47.717509
+EfficientNet-B0,cpu,108,47.755665
+EfficientNet-B0,cpu,109,47.463938
+EfficientNet-B0,cpu,110,46.942993
+EfficientNet-B0,cpu,111,46.030615
+EfficientNet-B0,cpu,112,49.462024
+EfficientNet-B0,cpu,113,46.765257
+EfficientNet-B0,cpu,114,47.113992
+EfficientNet-B0,cpu,115,55.659344
+EfficientNet-B0,cpu,116,50.346535
+EfficientNet-B0,cpu,117,48.141627
+EfficientNet-B0,cpu,118,48.068333
+EfficientNet-B0,cpu,119,49.564082
+EfficientNet-B0,cpu,120,45.655713
+EfficientNet-B0,cpu,121,45.719757
+EfficientNet-B0,cpu,122,54.638504
+EfficientNet-B0,cpu,123,53.051994
+EfficientNet-B0,cpu,124,47.936673
+EfficientNet-B0,cpu,125,44.497875
+EfficientNet-B0,cpu,126,44.057943
+EfficientNet-B0,cpu,127,46.40931
+EfficientNet-B0,cpu,128,44.852435
+EfficientNet-B0,cpu,129,50.548397
+EfficientNet-B0,cpu,130,52.791184
+EfficientNet-B0,cpu,131,55.100472
+EfficientNet-B0,cpu,132,49.503434
+EfficientNet-B0,cpu,133,52.789799
+EfficientNet-B0,cpu,134,52.356186
+EfficientNet-B0,cpu,135,54.369949
+EfficientNet-B0,cpu,136,53.30391
+EfficientNet-B0,cpu,137,54.915604
+EfficientNet-B0,cpu,138,47.930682
+EfficientNet-B0,cpu,139,48.582036
+EfficientNet-B0,cpu,140,49.808822
+EfficientNet-B0,cpu,141,52.86821
+EfficientNet-B0,cpu,142,46.375024
+EfficientNet-B0,cpu,143,44.758571
+EfficientNet-B0,cpu,144,44.895049
+EfficientNet-B0,cpu,145,57.726246
+EfficientNet-B0,cpu,146,52.83527
+EfficientNet-B0,cpu,147,58.096978
+EfficientNet-B0,cpu,148,56.095787
+EfficientNet-B0,cpu,149,52.288823
+EfficientNet-B0,cpu,150,52.847559
+EfficientNet-B0,cpu,151,54.665879
+EfficientNet-B0,cpu,152,59.069329
+EfficientNet-B0,cpu,153,59.288504
+EfficientNet-B0,cpu,154,54.804409
+EfficientNet-B0,cpu,155,54.119395
+EfficientNet-B0,cpu,156,47.360604
+EfficientNet-B0,cpu,157,45.63435
+EfficientNet-B0,cpu,158,36.537248
+EfficientNet-B0,cpu,159,35.298804
+EfficientNet-B0,cpu,160,43.174857
+EfficientNet-B0,cpu,161,35.029811
+EfficientNet-B0,cpu,162,36.055258
+EfficientNet-B0,cpu,163,35.245717
+EfficientNet-B0,cpu,164,35.418154
+EfficientNet-B0,cpu,165,35.147681
+EfficientNet-B0,cpu,166,35.172369
+EfficientNet-B0,cpu,167,36.512507
+EfficientNet-B0,cpu,168,35.622266
+EfficientNet-B0,cpu,169,50.629126
+EfficientNet-B0,cpu,170,37.662795
+EfficientNet-B0,cpu,171,37.44341
+EfficientNet-B0,cpu,172,37.086097
+EfficientNet-B0,cpu,173,36.083176
+EfficientNet-B0,cpu,174,35.15583
+EfficientNet-B0,cpu,175,35.232149
+EfficientNet-B0,cpu,176,35.395401
+EfficientNet-B0,cpu,177,39.108043
+EfficientNet-B0,cpu,178,34.719694
+EfficientNet-B0,cpu,179,34.485273
+EfficientNet-B0,cpu,180,35.435508
+EfficientNet-B0,cpu,181,35.093527
+EfficientNet-B0,cpu,182,35.755782
+EfficientNet-B0,cpu,183,35.89182
+EfficientNet-B0,cpu,184,36.109537
+EfficientNet-B0,cpu,185,35.455095
+EfficientNet-B0,cpu,186,34.836026
+EfficientNet-B0,cpu,187,39.165553
+EfficientNet-B0,cpu,188,42.179439
+EfficientNet-B0,cpu,189,36.947045
+EfficientNet-B0,cpu,190,36.696924
+EfficientNet-B0,cpu,191,37.588246
+EfficientNet-B0,cpu,192,36.354682
+EfficientNet-B0,cpu,193,37.152745
+EfficientNet-B0,cpu,194,40.383055
+EfficientNet-B0,cpu,195,38.616949
+EfficientNet-B0,cpu,196,40.559948
+EfficientNet-B0,cpu,197,57.474563
+EfficientNet-B0,cpu,198,43.389926
+EfficientNet-B0,cpu,199,38.074474
+EfficientNet-B0,cpu,200,37.274855
+EfficientNet-B0,cuda:0,1,7.845303
+EfficientNet-B0,cuda:0,2,8.090781
+EfficientNet-B0,cuda:0,3,8.19616
+EfficientNet-B0,cuda:0,4,7.682287
+EfficientNet-B0,cuda:0,5,7.971301
+EfficientNet-B0,cuda:0,6,7.758417
+EfficientNet-B0,cuda:0,7,8.171248
+EfficientNet-B0,cuda:0,8,7.825119
+EfficientNet-B0,cuda:0,9,8.131486
+EfficientNet-B0,cuda:0,10,8.476201
+EfficientNet-B0,cuda:0,11,8.210781
+EfficientNet-B0,cuda:0,12,8.483888
+EfficientNet-B0,cuda:0,13,7.998029
+EfficientNet-B0,cuda:0,14,7.846911
+EfficientNet-B0,cuda:0,15,8.081075
+EfficientNet-B0,cuda:0,16,7.735251
+EfficientNet-B0,cuda:0,17,8.302538
+EfficientNet-B0,cuda:0,18,7.873002
+EfficientNet-B0,cuda:0,19,7.802664
+EfficientNet-B0,cuda:0,20,8.1181
+EfficientNet-B0,cuda:0,21,7.790838
+EfficientNet-B0,cuda:0,22,8.187016
+EfficientNet-B0,cuda:0,23,7.930631
+EfficientNet-B0,cuda:0,24,7.922821
+EfficientNet-B0,cuda:0,25,8.271427
+EfficientNet-B0,cuda:0,26,7.985515
+EfficientNet-B0,cuda:0,27,8.130024
+EfficientNet-B0,cuda:0,28,7.884473
+EfficientNet-B0,cuda:0,29,8.526877
+EfficientNet-B0,cuda:0,30,7.963369
+EfficientNet-B0,cuda:0,31,7.887188
+EfficientNet-B0,cuda:0,32,7.927849
+EfficientNet-B0,cuda:0,33,7.734236
+EfficientNet-B0,cuda:0,34,7.824908
+EfficientNet-B0,cuda:0,35,8.484696
+EfficientNet-B0,cuda:0,36,9.460947
+EfficientNet-B0,cuda:0,37,8.182225
+EfficientNet-B0,cuda:0,38,8.131472
+EfficientNet-B0,cuda:0,39,8.339327
+EfficientNet-B0,cuda:0,40,7.69931
+EfficientNet-B0,cuda:0,41,7.906098
+EfficientNet-B0,cuda:0,42,7.911384
+EfficientNet-B0,cuda:0,43,7.877802
+EfficientNet-B0,cuda:0,44,8.172255
+EfficientNet-B0,cuda:0,45,7.687717
+EfficientNet-B0,cuda:0,46,13.542009
+EfficientNet-B0,cuda:0,47,13.872714
+EfficientNet-B0,cuda:0,48,13.205871
+EfficientNet-B0,cuda:0,49,8.580963
+EfficientNet-B0,cuda:0,50,7.884226
+EfficientNet-B0,cuda:0,51,8.039768
+EfficientNet-B0,cuda:0,52,8.269072
+EfficientNet-B0,cuda:0,53,8.015929
+EfficientNet-B0,cuda:0,54,8.02874
+EfficientNet-B0,cuda:0,55,8.064959
+EfficientNet-B0,cuda:0,56,8.133486
+EfficientNet-B0,cuda:0,57,7.958056
+EfficientNet-B0,cuda:0,58,8.260115
+EfficientNet-B0,cuda:0,59,7.882854
+EfficientNet-B0,cuda:0,60,7.95215
+EfficientNet-B0,cuda:0,61,7.655866
+EfficientNet-B0,cuda:0,62,7.905043
+EfficientNet-B0,cuda:0,63,7.966875
+EfficientNet-B0,cuda:0,64,7.903824
+EfficientNet-B0,cuda:0,65,8.211102
+EfficientNet-B0,cuda:0,66,8.194914
+EfficientNet-B0,cuda:0,67,8.699649
+EfficientNet-B0,cuda:0,68,8.044176
+EfficientNet-B0,cuda:0,69,7.748359
+EfficientNet-B0,cuda:0,70,7.92562
+EfficientNet-B0,cuda:0,71,7.869502
+EfficientNet-B0,cuda:0,72,10.398265
+EfficientNet-B0,cuda:0,73,8.219615
+EfficientNet-B0,cuda:0,74,8.062619
+EfficientNet-B0,cuda:0,75,8.010701
+EfficientNet-B0,cuda:0,76,8.112473
+EfficientNet-B0,cuda:0,77,8.151371
+EfficientNet-B0,cuda:0,78,7.887284
+EfficientNet-B0,cuda:0,79,7.926203
+EfficientNet-B0,cuda:0,80,7.738
+EfficientNet-B0,cuda:0,81,8.147303
+EfficientNet-B0,cuda:0,82,8.051586
+EfficientNet-B0,cuda:0,83,7.934368
+EfficientNet-B0,cuda:0,84,8.264836
+EfficientNet-B0,cuda:0,85,9.337717
+EfficientNet-B0,cuda:0,86,7.839762
+EfficientNet-B0,cuda:0,87,8.064855
+EfficientNet-B0,cuda:0,88,8.175337
+EfficientNet-B0,cuda:0,89,8.340495
+EfficientNet-B0,cuda:0,90,10.112444
+EfficientNet-B0,cuda:0,91,8.263017
+EfficientNet-B0,cuda:0,92,8.434109
+EfficientNet-B0,cuda:0,93,8.526918
+EfficientNet-B0,cuda:0,94,8.408257
+EfficientNet-B0,cuda:0,95,8.169655
+EfficientNet-B0,cuda:0,96,8.581003
+EfficientNet-B0,cuda:0,97,8.112434
+EfficientNet-B0,cuda:0,98,8.394687
+EfficientNet-B0,cuda:0,99,8.042401
+EfficientNet-B0,cuda:0,100,8.197423
+EfficientNet-B0,cuda:0,101,7.941015
+EfficientNet-B0,cuda:0,102,7.97202
+EfficientNet-B0,cuda:0,103,7.926895
+EfficientNet-B0,cuda:0,104,7.998838
+EfficientNet-B0,cuda:0,105,8.540507
+EfficientNet-B0,cuda:0,106,8.573761
+EfficientNet-B0,cuda:0,107,8.401548
+EfficientNet-B0,cuda:0,108,8.26098
+EfficientNet-B0,cuda:0,109,9.418678
+EfficientNet-B0,cuda:0,110,8.490952
+EfficientNet-B0,cuda:0,111,7.996464
+EfficientNet-B0,cuda:0,112,8.579285
+EfficientNet-B0,cuda:0,113,8.748247
+EfficientNet-B0,cuda:0,114,8.539568
+EfficientNet-B0,cuda:0,115,12.067313
+EfficientNet-B0,cuda:0,116,11.368596
+EfficientNet-B0,cuda:0,117,8.166207
+EfficientNet-B0,cuda:0,118,7.813525
+EfficientNet-B0,cuda:0,119,8.197292
+EfficientNet-B0,cuda:0,120,7.853774
+EfficientNet-B0,cuda:0,121,8.134333
+EfficientNet-B0,cuda:0,122,7.991543
+EfficientNet-B0,cuda:0,123,8.108188
+EfficientNet-B0,cuda:0,124,7.917719
+EfficientNet-B0,cuda:0,125,9.724614
+EfficientNet-B0,cuda:0,126,8.774407
+EfficientNet-B0,cuda:0,127,8.606079
+EfficientNet-B0,cuda:0,128,8.138657
+EfficientNet-B0,cuda:0,129,7.841661
+EfficientNet-B0,cuda:0,130,8.090692
+EfficientNet-B0,cuda:0,131,8.276269
+EfficientNet-B0,cuda:0,132,8.11718
+EfficientNet-B0,cuda:0,133,8.35435
+EfficientNet-B0,cuda:0,134,8.310102
+EfficientNet-B0,cuda:0,135,8.299324
+EfficientNet-B0,cuda:0,136,9.039283
+EfficientNet-B0,cuda:0,137,8.078416
+EfficientNet-B0,cuda:0,138,7.979356
+EfficientNet-B0,cuda:0,139,7.830777
+EfficientNet-B0,cuda:0,140,8.18182
+EfficientNet-B0,cuda:0,141,8.02513
+EfficientNet-B0,cuda:0,142,8.594636
+EfficientNet-B0,cuda:0,143,7.966301
+EfficientNet-B0,cuda:0,144,8.142695
+EfficientNet-B0,cuda:0,145,8.234909
+EfficientNet-B0,cuda:0,146,7.853206
+EfficientNet-B0,cuda:0,147,8.091573
+EfficientNet-B0,cuda:0,148,7.95199
+EfficientNet-B0,cuda:0,149,7.955917
+EfficientNet-B0,cuda:0,150,8.089431
+EfficientNet-B0,cuda:0,151,7.713996
+EfficientNet-B0,cuda:0,152,8.121838
+EfficientNet-B0,cuda:0,153,7.928554
+EfficientNet-B0,cuda:0,154,8.404727
+EfficientNet-B0,cuda:0,155,9.999205
+EfficientNet-B0,cuda:0,156,8.414966
+EfficientNet-B0,cuda:0,157,7.79089
+EfficientNet-B0,cuda:0,158,8.056236
+EfficientNet-B0,cuda:0,159,8.164125
+EfficientNet-B0,cuda:0,160,7.842969
+EfficientNet-B0,cuda:0,161,7.787171
+EfficientNet-B0,cuda:0,162,8.038157
+EfficientNet-B0,cuda:0,163,8.352066
+EfficientNet-B0,cuda:0,164,8.116393
+EfficientNet-B0,cuda:0,165,8.189405
+EfficientNet-B0,cuda:0,166,8.302065
+EfficientNet-B0,cuda:0,167,8.264353
+EfficientNet-B0,cuda:0,168,8.089132
+EfficientNet-B0,cuda:0,169,12.362746
+EfficientNet-B0,cuda:0,170,13.893306
+EfficientNet-B0,cuda:0,171,14.145408
+EfficientNet-B0,cuda:0,172,8.625243
+EfficientNet-B0,cuda:0,173,8.25664
+EfficientNet-B0,cuda:0,174,7.818488
+EfficientNet-B0,cuda:0,175,8.05067
+EfficientNet-B0,cuda:0,176,7.728008
+EfficientNet-B0,cuda:0,177,8.065459
+EfficientNet-B0,cuda:0,178,7.826338
+EfficientNet-B0,cuda:0,179,7.765295
+EfficientNet-B0,cuda:0,180,8.093307
+EfficientNet-B0,cuda:0,181,7.751872
+EfficientNet-B0,cuda:0,182,12.649146
+EfficientNet-B0,cuda:0,183,8.118061
+EfficientNet-B0,cuda:0,184,7.923314
+EfficientNet-B0,cuda:0,185,7.890807
+EfficientNet-B0,cuda:0,186,7.762518
+EfficientNet-B0,cuda:0,187,8.418915
+EfficientNet-B0,cuda:0,188,7.959769
+EfficientNet-B0,cuda:0,189,8.067241
+EfficientNet-B0,cuda:0,190,10.449113
+EfficientNet-B0,cuda:0,191,8.527676
+EfficientNet-B0,cuda:0,192,8.215441
+EfficientNet-B0,cuda:0,193,7.716671
+EfficientNet-B0,cuda:0,194,8.157293
+EfficientNet-B0,cuda:0,195,7.785502
+EfficientNet-B0,cuda:0,196,7.836406
+EfficientNet-B0,cuda:0,197,7.813796
+EfficientNet-B0,cuda:0,198,7.570084
+EfficientNet-B0,cuda:0,199,8.23534
+EfficientNet-B0,cuda:0,200,7.890974
+ResNet-18,cpu,1,52.905493
+ResNet-18,cpu,2,55.440723
+ResNet-18,cpu,3,54.678786
+ResNet-18,cpu,4,57.088332
+ResNet-18,cpu,5,53.723603
+ResNet-18,cpu,6,58.373247
+ResNet-18,cpu,7,55.91918
+ResNet-18,cpu,8,55.052714
+ResNet-18,cpu,9,54.352726
+ResNet-18,cpu,10,53.85705
+ResNet-18,cpu,11,71.410307
+ResNet-18,cpu,12,57.23107
+ResNet-18,cpu,13,58.82601
+ResNet-18,cpu,14,58.883649
+ResNet-18,cpu,15,59.287119
+ResNet-18,cpu,16,55.797122
+ResNet-18,cpu,17,62.580333
+ResNet-18,cpu,18,54.263907
+ResNet-18,cpu,19,54.189389
+ResNet-18,cpu,20,53.491699
+ResNet-18,cpu,21,54.437733
+ResNet-18,cpu,22,55.886202
+ResNet-18,cpu,23,54.996619
+ResNet-18,cpu,24,53.48138
+ResNet-18,cpu,25,55.492942
+ResNet-18,cpu,26,53.748836
+ResNet-18,cpu,27,52.496133
+ResNet-18,cpu,28,54.866362
+ResNet-18,cpu,29,58.495063
+ResNet-18,cpu,30,65.904717
+ResNet-18,cpu,31,53.61081
+ResNet-18,cpu,32,56.489654
+ResNet-18,cpu,33,55.473167
+ResNet-18,cpu,34,54.402325
+ResNet-18,cpu,35,62.384377
+ResNet-18,cpu,36,53.910177
+ResNet-18,cpu,37,54.313212
+ResNet-18,cpu,38,55.032464
+ResNet-18,cpu,39,55.247792
+ResNet-18,cpu,40,54.754219
+ResNet-18,cpu,41,59.066864
+ResNet-18,cpu,42,56.429051
+ResNet-18,cpu,43,55.171712
+ResNet-18,cpu,44,54.660864
+ResNet-18,cpu,45,54.657274
+ResNet-18,cpu,46,58.014716
+ResNet-18,cpu,47,58.929199
+ResNet-18,cpu,48,68.832132
+ResNet-18,cpu,49,53.999126
+ResNet-18,cpu,50,55.162556
+ResNet-18,cpu,51,76.444288
+ResNet-18,cpu,52,89.406896
+ResNet-18,cpu,53,80.472888
+ResNet-18,cpu,54,78.071927
+ResNet-18,cpu,55,78.432555
+ResNet-18,cpu,56,79.348382
+ResNet-18,cpu,57,73.742307
+ResNet-18,cpu,58,77.614064
+ResNet-18,cpu,59,80.040058
+ResNet-18,cpu,60,75.702336
+ResNet-18,cpu,61,79.295564
+ResNet-18,cpu,62,84.568264
+ResNet-18,cpu,63,77.99615
+ResNet-18,cpu,64,79.275177
+ResNet-18,cpu,65,83.216138
+ResNet-18,cpu,66,77.051728
+ResNet-18,cpu,67,77.158033
+ResNet-18,cpu,68,83.222552
+ResNet-18,cpu,69,83.300749
+ResNet-18,cpu,70,79.776832
+ResNet-18,cpu,71,76.021679
+ResNet-18,cpu,72,72.892671
+ResNet-18,cpu,73,75.83787
+ResNet-18,cpu,74,76.552143
+ResNet-18,cpu,75,87.768961
+ResNet-18,cpu,76,95.89158
+ResNet-18,cpu,77,93.940239
+ResNet-18,cpu,78,73.226271
+ResNet-18,cpu,79,73.7251
+ResNet-18,cpu,80,74.851414
+ResNet-18,cpu,81,73.117382
+ResNet-18,cpu,82,78.840848
+ResNet-18,cpu,83,83.250392
+ResNet-18,cpu,84,80.950547
+ResNet-18,cpu,85,75.974157
+ResNet-18,cpu,86,78.497902
+ResNet-18,cpu,87,75.804093
+ResNet-18,cpu,88,77.451159
+ResNet-18,cpu,89,76.7569
+ResNet-18,cpu,90,102.375062
+ResNet-18,cpu,91,72.685437
+ResNet-18,cpu,92,75.28216
+ResNet-18,cpu,93,76.170925
+ResNet-18,cpu,94,79.499955
+ResNet-18,cpu,95,76.661559
+ResNet-18,cpu,96,80.31481
+ResNet-18,cpu,97,70.887021
+ResNet-18,cpu,98,73.507398
+ResNet-18,cpu,99,79.254596
+ResNet-18,cpu,100,91.474224
+ResNet-18,cpu,101,78.138523
+ResNet-18,cpu,102,83.57404
+ResNet-18,cpu,103,86.995744
+ResNet-18,cpu,104,84.131062
+ResNet-18,cpu,105,81.734025
+ResNet-18,cpu,106,75.551234
+ResNet-18,cpu,107,81.084855
+ResNet-18,cpu,108,75.0342
+ResNet-18,cpu,109,74.580866
+ResNet-18,cpu,110,76.519194
+ResNet-18,cpu,111,86.430854
+ResNet-18,cpu,112,82.411144
+ResNet-18,cpu,113,82.794826
+ResNet-18,cpu,114,86.267628
+ResNet-18,cpu,115,91.79224
+ResNet-18,cpu,116,79.191714
+ResNet-18,cpu,117,84.305328
+ResNet-18,cpu,118,59.213759
+ResNet-18,cpu,119,60.453387
+ResNet-18,cpu,120,60.906226
+ResNet-18,cpu,121,55.220729
+ResNet-18,cpu,122,53.480817
+ResNet-18,cpu,123,53.647718
+ResNet-18,cpu,124,53.264894
+ResNet-18,cpu,125,53.835008
+ResNet-18,cpu,126,55.274559
+ResNet-18,cpu,127,54.103736
+ResNet-18,cpu,128,56.648924
+ResNet-18,cpu,129,55.389323
+ResNet-18,cpu,130,55.909787
+ResNet-18,cpu,131,61.567557
+ResNet-18,cpu,132,52.282221
+ResNet-18,cpu,133,54.630347
+ResNet-18,cpu,134,52.909946
+ResNet-18,cpu,135,57.732188
+ResNet-18,cpu,136,72.049868
+ResNet-18,cpu,137,55.043335
+ResNet-18,cpu,138,55.805687
+ResNet-18,cpu,139,54.477394
+ResNet-18,cpu,140,55.306426
+ResNet-18,cpu,141,54.048239
+ResNet-18,cpu,142,54.418714
+ResNet-18,cpu,143,56.026859
+ResNet-18,cpu,144,57.368771
+ResNet-18,cpu,145,58.527784
+ResNet-18,cpu,146,56.31367
+ResNet-18,cpu,147,56.581984
+ResNet-18,cpu,148,55.446282
+ResNet-18,cpu,149,64.858341
+ResNet-18,cpu,150,55.618578
+ResNet-18,cpu,151,55.873665
+ResNet-18,cpu,152,55.140638
+ResNet-18,cpu,153,54.515545
+ResNet-18,cpu,154,71.306518
+ResNet-18,cpu,155,59.857149
+ResNet-18,cpu,156,58.949753
+ResNet-18,cpu,157,56.288697
+ResNet-18,cpu,158,56.564979
+ResNet-18,cpu,159,56.119926
+ResNet-18,cpu,160,54.269757
+ResNet-18,cpu,161,61.089723
+ResNet-18,cpu,162,62.036831
+ResNet-18,cpu,163,59.071711
+ResNet-18,cpu,164,57.745048
+ResNet-18,cpu,165,56.920661
+ResNet-18,cpu,166,63.639913
+ResNet-18,cpu,167,56.374221
+ResNet-18,cpu,168,55.601653
+ResNet-18,cpu,169,53.336995
+ResNet-18,cpu,170,54.245446
+ResNet-18,cpu,171,53.357648
+ResNet-18,cpu,172,68.160742
+ResNet-18,cpu,173,56.179218
+ResNet-18,cpu,174,57.559753
+ResNet-18,cpu,175,55.572469
+ResNet-18,cpu,176,51.874267
+ResNet-18,cpu,177,56.060291
+ResNet-18,cpu,178,52.647704
+ResNet-18,cpu,179,54.70936
+ResNet-18,cpu,180,54.358671
+ResNet-18,cpu,181,55.39544
+ResNet-18,cpu,182,55.755584
+ResNet-18,cpu,183,56.585164
+ResNet-18,cpu,184,60.550988
+ResNet-18,cpu,185,53.432625
+ResNet-18,cpu,186,54.318967
+ResNet-18,cpu,187,54.795315
+ResNet-18,cpu,188,56.354779
+ResNet-18,cpu,189,55.514053
+ResNet-18,cpu,190,55.664622
+ResNet-18,cpu,191,74.05793
+ResNet-18,cpu,192,55.590682
+ResNet-18,cpu,193,54.750454
+ResNet-18,cpu,194,57.665868
+ResNet-18,cpu,195,57.819408
+ResNet-18,cpu,196,55.019577
+ResNet-18,cpu,197,56.464836
+ResNet-18,cpu,198,57.703757
+ResNet-18,cpu,199,55.295022
+ResNet-18,cpu,200,55.286982
+ResNet-18,cuda:0,1,3.943032
+ResNet-18,cuda:0,2,3.911042
+ResNet-18,cuda:0,3,3.919941
+ResNet-18,cuda:0,4,3.933721
+ResNet-18,cuda:0,5,3.922851
+ResNet-18,cuda:0,6,3.915264
+ResNet-18,cuda:0,7,3.905283
+ResNet-18,cuda:0,8,3.941568
+ResNet-18,cuda:0,9,2.994757
+ResNet-18,cuda:0,10,2.60563
+ResNet-18,cuda:0,11,2.677052
+ResNet-18,cuda:0,12,2.57848
+ResNet-18,cuda:0,13,2.752629
+ResNet-18,cuda:0,14,2.702274
+ResNet-18,cuda:0,15,2.811365
+ResNet-18,cuda:0,16,2.848719
+ResNet-18,cuda:0,17,2.526078
+ResNet-18,cuda:0,18,2.594965
+ResNet-18,cuda:0,19,2.5991
+ResNet-18,cuda:0,20,2.51799
+ResNet-18,cuda:0,21,2.496712
+ResNet-18,cuda:0,22,2.556191
+ResNet-18,cuda:0,23,2.541967
+ResNet-18,cuda:0,24,2.724511
+ResNet-18,cuda:0,25,2.623441
+ResNet-18,cuda:0,26,2.950186
+ResNet-18,cuda:0,27,2.508073
+ResNet-18,cuda:0,28,2.504113
+ResNet-18,cuda:0,29,2.472878
+ResNet-18,cuda:0,30,2.853872
+ResNet-18,cuda:0,31,2.778969
+ResNet-18,cuda:0,32,2.499861
+ResNet-18,cuda:0,33,2.493722
+ResNet-18,cuda:0,34,2.659806
+ResNet-18,cuda:0,35,2.48855
+ResNet-18,cuda:0,36,2.480441
+ResNet-18,cuda:0,37,2.532722
+ResNet-18,cuda:0,38,2.612598
+ResNet-18,cuda:0,39,2.856606
+ResNet-18,cuda:0,40,2.688914
+ResNet-18,cuda:0,41,2.515942
+ResNet-18,cuda:0,42,2.546275
+ResNet-18,cuda:0,43,2.542911
+ResNet-18,cuda:0,44,2.793501
+ResNet-18,cuda:0,45,2.550683
+ResNet-18,cuda:0,46,2.492051
+ResNet-18,cuda:0,47,2.63076
+ResNet-18,cuda:0,48,2.481532
+ResNet-18,cuda:0,49,2.597113
+ResNet-18,cuda:0,50,2.495282
+ResNet-18,cuda:0,51,2.575886
+ResNet-18,cuda:0,52,2.554938
+ResNet-18,cuda:0,53,2.699618
+ResNet-18,cuda:0,54,2.539631
+ResNet-18,cuda:0,55,2.566152
+ResNet-18,cuda:0,56,2.551913
+ResNet-18,cuda:0,57,2.686121
+ResNet-18,cuda:0,58,2.498903
+ResNet-18,cuda:0,59,2.478788
+ResNet-18,cuda:0,60,2.490733
+ResNet-18,cuda:0,61,2.671418
+ResNet-18,cuda:0,62,2.692422
+ResNet-18,cuda:0,63,2.502136
+ResNet-18,cuda:0,64,2.476726
+ResNet-18,cuda:0,65,2.667988
+ResNet-18,cuda:0,66,2.482343
+ResNet-18,cuda:0,67,2.489303
+ResNet-18,cuda:0,68,2.460244
+ResNet-18,cuda:0,69,2.601659
+ResNet-18,cuda:0,70,2.750979
+ResNet-18,cuda:0,71,2.568341
+ResNet-18,cuda:0,72,3.614538
+ResNet-18,cuda:0,73,2.795572
+ResNet-18,cuda:0,74,2.579106
+ResNet-18,cuda:0,75,2.510218
+ResNet-18,cuda:0,76,2.703143
+ResNet-18,cuda:0,77,3.047684
+ResNet-18,cuda:0,78,2.651428
+ResNet-18,cuda:0,79,2.501006
+ResNet-18,cuda:0,80,2.543148
+ResNet-18,cuda:0,81,2.699346
+ResNet-18,cuda:0,82,2.544674
+ResNet-18,cuda:0,83,2.53929
+ResNet-18,cuda:0,84,2.665135
+ResNet-18,cuda:0,85,2.773734
+ResNet-18,cuda:0,86,2.511421
+ResNet-18,cuda:0,87,2.793234
+ResNet-18,cuda:0,88,2.642375
+ResNet-18,cuda:0,89,6.383469
+ResNet-18,cuda:0,90,4.070373
+ResNet-18,cuda:0,91,3.547701
+ResNet-18,cuda:0,92,3.906792
+ResNet-18,cuda:0,93,3.778325
+ResNet-18,cuda:0,94,4.281945
+ResNet-18,cuda:0,95,4.51582
+ResNet-18,cuda:0,96,4.01045
+ResNet-18,cuda:0,97,2.994408
+ResNet-18,cuda:0,98,2.615999
+ResNet-18,cuda:0,99,2.616019
+ResNet-18,cuda:0,100,2.489161
+ResNet-18,cuda:0,101,4.049573
+ResNet-18,cuda:0,102,2.729701
+ResNet-18,cuda:0,103,2.530407
+ResNet-18,cuda:0,104,2.653261
+ResNet-18,cuda:0,105,2.449807
+ResNet-18,cuda:0,106,2.446867
+ResNet-18,cuda:0,107,2.474057
+ResNet-18,cuda:0,108,2.66175
+ResNet-18,cuda:0,109,2.449588
+ResNet-18,cuda:0,110,2.627455
+ResNet-18,cuda:0,111,2.477052
+ResNet-18,cuda:0,112,2.756889
+ResNet-18,cuda:0,113,2.451715
+ResNet-18,cuda:0,114,2.789768
+ResNet-18,cuda:0,115,2.452471
+ResNet-18,cuda:0,116,2.630038
+ResNet-18,cuda:0,117,2.563389
+ResNet-18,cuda:0,118,2.696654
+ResNet-18,cuda:0,119,2.477789
+ResNet-18,cuda:0,120,2.559903
+ResNet-18,cuda:0,121,2.576068
+ResNet-18,cuda:0,122,2.435025
+ResNet-18,cuda:0,123,2.461836
+ResNet-18,cuda:0,124,2.538467
+ResNet-18,cuda:0,125,2.59971
+ResNet-18,cuda:0,126,2.620481
+ResNet-18,cuda:0,127,2.543435
+ResNet-18,cuda:0,128,2.496767
+ResNet-18,cuda:0,129,2.45794
+ResNet-18,cuda:0,130,2.460575
+ResNet-18,cuda:0,131,2.448688
+ResNet-18,cuda:0,132,2.51522
+ResNet-18,cuda:0,133,2.592958
+ResNet-18,cuda:0,134,2.652331
+ResNet-18,cuda:0,135,2.536299
+ResNet-18,cuda:0,136,2.46846
+ResNet-18,cuda:0,137,2.530473
+ResNet-18,cuda:0,138,2.487746
+ResNet-18,cuda:0,139,2.498086
+ResNet-18,cuda:0,140,2.471549
+ResNet-18,cuda:0,141,2.513648
+ResNet-18,cuda:0,142,2.639791
+ResNet-18,cuda:0,143,2.616901
+ResNet-18,cuda:0,144,2.473174
+ResNet-18,cuda:0,145,2.515212
+ResNet-18,cuda:0,146,2.465601
+ResNet-18,cuda:0,147,2.559338
+ResNet-18,cuda:0,148,2.46226
+ResNet-18,cuda:0,149,2.531765
+ResNet-18,cuda:0,150,2.618815
+ResNet-18,cuda:0,151,2.673986
+ResNet-18,cuda:0,152,2.691431
+ResNet-18,cuda:0,153,3.188039
+ResNet-18,cuda:0,154,3.607792
+ResNet-18,cuda:0,155,3.585319
+ResNet-18,cuda:0,156,3.287794
+ResNet-18,cuda:0,157,3.659821
+ResNet-18,cuda:0,158,2.653891
+ResNet-18,cuda:0,159,2.541845
+ResNet-18,cuda:0,160,2.477127
+ResNet-18,cuda:0,161,2.792846
+ResNet-18,cuda:0,162,2.543437
+ResNet-18,cuda:0,163,2.448566
+ResNet-18,cuda:0,164,2.510165
+ResNet-18,cuda:0,165,2.645075
+ResNet-18,cuda:0,166,2.533861
+ResNet-18,cuda:0,167,2.458865
+ResNet-18,cuda:0,168,2.429245
+ResNet-18,cuda:0,169,2.629455
+ResNet-18,cuda:0,170,2.504268
+ResNet-18,cuda:0,171,2.450402
+ResNet-18,cuda:0,172,2.455003
+ResNet-18,cuda:0,173,2.572212
+ResNet-18,cuda:0,174,2.494527
+ResNet-18,cuda:0,175,2.47442
+ResNet-18,cuda:0,176,2.494218
+ResNet-18,cuda:0,177,2.618492
+ResNet-18,cuda:0,178,2.612047
+ResNet-18,cuda:0,179,2.450086
+ResNet-18,cuda:0,180,2.474541
+ResNet-18,cuda:0,181,2.562171
+ResNet-18,cuda:0,182,2.469895
+ResNet-18,cuda:0,183,2.457221
+ResNet-18,cuda:0,184,2.457722
+ResNet-18,cuda:0,185,2.559819
+ResNet-18,cuda:0,186,2.648509
+ResNet-18,cuda:0,187,2.763906
+ResNet-18,cuda:0,188,2.575528
+ResNet-18,cuda:0,189,2.5229
+ResNet-18,cuda:0,190,2.464311
+ResNet-18,cuda:0,191,2.725547
+ResNet-18,cuda:0,192,2.536285
+ResNet-18,cuda:0,193,2.544758
+ResNet-18,cuda:0,194,2.583212
+ResNet-18,cuda:0,195,2.571401
+ResNet-18,cuda:0,196,2.628247
+ResNet-18,cuda:0,197,2.481883
+ResNet-18,cuda:0,198,2.679853
+ResNet-18,cuda:0,199,2.466978
+ResNet-18,cuda:0,200,2.642698
