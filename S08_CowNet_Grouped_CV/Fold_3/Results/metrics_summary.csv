@@ -1,0 +1,2 @@
+accuracy,balanced_accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,best_val_accuracy,best_epoch,epochs,batch_size,learning_rate,training_time_seconds,train_samples,val_samples,test_samples
+0.9581005586592178,0.9567664439378953,0.9586187760725631,0.9567664439378953,0.9570384201119918,0.9576921259572517,0.9698340874811463,12,15,32,0.001,197.29174637794495,1926,663,716

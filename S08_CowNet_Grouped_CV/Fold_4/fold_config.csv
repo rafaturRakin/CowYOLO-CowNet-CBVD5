@@ -1,0 +1,2 @@
+cv_run,training_folds,validation_fold,test_fold,epochs,batch_size,learning_rate,train_crops,val_crops,test_crops,train_videos,val_videos,test_videos,training_time_seconds
+4,"[0, 1, 2]",4,3,15,32,0.001,2022,620,663,186,57,66,220.93884944915771
